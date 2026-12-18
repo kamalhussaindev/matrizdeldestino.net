@@ -42,7 +42,8 @@ const tocHeadings = [
   { depth: 2, slug: 'en-cada-posicion-de-la-matriz', text: 'En cada posición de la matriz' },
 ];
 
-const title = entry.data.title ?? `Arcano ${numero} ${nombre}: Significado Completo | Matriz del Destino`;
+const fullTitle = `Arcano ${numero} ${nombre}: Significado Completo | Matriz del Destino`;
+const title = entry.data.title ?? (fullTitle.length > 65 ? `Arcano ${numero} ${nombre}: Significado | Matriz del Destino` : fullTitle);
 const description =
   metaDescription ??
   `Descubre gratis el Arcano ${numero} ${nombre} en la Matriz del Destino: en el amor, el trabajo, zona de confort, cola kármica y línea del dinero.`;
