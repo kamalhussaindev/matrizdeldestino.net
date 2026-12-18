@@ -3,12 +3,12 @@ slug: "arcano-22-el-loco-matriz-del-destino"
 title: "Arcano 22 El Loco: Cómo Vivir Esta Energía"
 metaDescription: "Descubre el significado completo del Arcano 22 El Loco en la Matriz del Destino: energía positiva, negativa, en el amor, el trabajo y cómo vivir esta energía en tu vida."
 publishDate: 2026-07-15
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["arcanos", "arcano 22", "el loco", "matriz del destino"]
 heroImage: "/images/blog/arcano-22-el-loco-matriz-del-destino.webp"
 ---
 
-Leer el significado del Arcano 22 es fácil: potencial puro, libertad, comienzos sin cargas. Lo difícil es reconocer esa energía cuando aparece en tu propia semana, en una decisión concreta, en un impulso que sentiste esta misma mañana. Este artículo no repite el significado completo del arcano —para eso ya tenemos [una página dedicada](/arcanos/22/)— sino que se enfoca en algo más práctico: cómo se ve, en la vida real, tener el Arcano 22 activo, y qué hacer con esa energía cuando la notas.
+Leer el significado del Arcano 22 es fácil: potencial puro, libertad, comienzos sin cargas. Lo difícil es reconocer esa energía cuando aparece en tu propia semana, en una decisión concreta, en un impulso que sentiste esta misma mañana. Este artículo no repite el significado completo del arcano —para eso ya tenemos [una página dedicada](/arcanos/arcano-22-el-loco/)— sino que se enfoca en algo más práctico: cómo se ve, en la vida real, tener el Arcano 22 activo, y qué hacer con esa energía cuando la notas.
 
 ## La diferencia entre conocer el Arcano 22 y vivirlo
 
@@ -42,6 +42,6 @@ Trabajar el Arcano 22 de forma práctica no significa reprimir el impulso de lib
 
 El desborde del Arcano 22 no se ve como caos evidente, sino como una acumulación silenciosa de comienzos sin final: proyectos a medias, vínculos que nunca terminan de profundizarse, una sensación crónica de estar siempre "por empezar algo nuevo" sin haber consolidado lo anterior. Si notás este patrón repitiéndose en varias áreas de tu vida al mismo tiempo —trabajo, relaciones, proyectos personales—, probablemente esta energía necesite más estructura consciente, no menos libertad.
 
-Para el significado completo del Arcano 22 en la Matriz del Destino, visita [nuestra página dedicada](/arcanos/22/).
+Para el significado completo del Arcano 22 en la Matriz del Destino, visita [nuestra página dedicada](/arcanos/arcano-22-el-loco/).
 
 Si todavía no calculaste tu matriz y quieres ver en qué posición exacta aparece el Arcano 22 en tu caso —y cómo se combina con el resto de tu octagrama—, puedes [calcular tu Matriz del Destino](/) gratis en menos de un minuto.

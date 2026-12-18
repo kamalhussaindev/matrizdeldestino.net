@@ -4,7 +4,7 @@ title: "Cola Kármica en la Matriz del Destino — Qué Es y Cómo Leerla"
 metaDescription: "Descubre qué es la cola kármica en la Matriz del Destino: cómo encontrarla, qué patrones revela y cómo transformarla. Guía completa con ejemplos."
 keywords: ["cola kármica", "cola karmica matriz del destino", "karma matriz del destino", "patrones kármicos"]
 relatedGuias: ["que-es-la-matriz-del-destino", "como-calcular-la-matriz-del-destino"]
-author: "Equipo de Arcania"
+author: "Kamal Hussain"
 hreflangEn: "https://mymatrixofdestiny.com/blog/what-is-karmic-tail-matrix-of-destiny"
 heroImage: "/images/guias/guia-cola-karmica-matriz-del-destino.webp"
 faqs:

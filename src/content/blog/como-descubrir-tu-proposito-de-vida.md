@@ -3,7 +3,7 @@ slug: "como-descubrir-tu-proposito-de-vida"
 title: "Cómo descubrir tu propósito de vida con la Matriz del Destino"
 metaDescription: "Tu Matriz del Destino describe cuatro capas de propósito: personal, social, general y planetario. Así se leen juntas para entender hacia dónde te dirige tu energía."
 publishDate: 2026-02-03
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["propósito", "autoconocimiento"]
 featured: true
 heroImage: "/images/blog/blog-como-descubrir-tu-proposito-de-vida.webp"
@@ -15,7 +15,7 @@ heroImage: "/images/blog/blog-como-descubrir-tu-proposito-de-vida.webp"
 
 Tu matriz calcula un **propósito personal**, un **propósito social**, un **propósito general** y un **propósito planetario**. Cada uno responde a una pregunta distinta: qué necesitas resolver para ti mismo, cómo te vinculas con tu entorno cercano, qué tipo de contribución más amplia estás llamado a hacer, y cuál es tu aporte a algo todavía mayor. Leerlos en ese orden —de adentro hacia afuera— suele ser mucho más revelador que empezar por el más abstracto.
 
-Por ejemplo, si tu propósito personal corresponde al [Arcano 1: El Mago](/arcanos/1/), es probable que tu tarea sea aprender a concretar ideas en vez de dispersarte entre demasiados proyectos a la vez; si en cambio te tocó el [Arcano 9: El Ermitaño](/arcanos/9/), es más probable que tu propósito pase por encontrarte contigo mismo antes de involucrarte plenamente con los demás.
+Por ejemplo, si tu propósito personal corresponde al [Arcano 1: El Mago](/arcanos/arcano-1-el-mago/), es probable que tu tarea sea aprender a concretar ideas en vez de dispersarte entre demasiados proyectos a la vez; si en cambio te tocó el [Arcano 9: El Ermitaño](/arcanos/arcano-9-el-ermitano/), es más probable que tu propósito pase por encontrarte contigo mismo antes de involucrarte plenamente con los demás.
 
 ## Por qué conviene empezar por el propósito personal
 
@@ -27,6 +27,6 @@ Un error común es esperar que el propósito personal indique una profesión esp
 
 ## Cómo verlo en tu propia matriz
 
-Y si tu propósito planetario señala el [Arcano 21: El Mundo](/arcanos/21/), tu aporte colectivo probablemente tenga que ver con ayudar a otros a integrar y cerrar ciclos de forma consciente.
+Y si tu propósito planetario señala el [Arcano 21: El Mundo](/arcanos/arcano-21-el-mundo/), tu aporte colectivo probablemente tenga que ver con ayudar a otros a integrar y cerrar ciclos de forma consciente.
 
 Si aún no has calculado tu resultado, puedes hacerlo gratis en nuestra [calculadora de la Matriz del Destino](/): vas a encontrar tus cuatro propósitos ya interpretados en la pestaña "Propósito" de tu resultado, combinados con el significado del arcano que le corresponde a cada uno. Si quieres profundizar en la lógica completa detrás de cada posición, te recomendamos también nuestra guía sobre [cómo leer la Matriz del Destino](/guias/como-leer-la-matriz-del-destino/).

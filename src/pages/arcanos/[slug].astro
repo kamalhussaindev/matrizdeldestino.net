@@ -1,4 +1,5 @@
 ---
+import { arcanoUrl, ARCANO_SLUGS } from '../../lib/arcanoUrl';
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -13,7 +14,7 @@ import { getArcana } from '../../lib/matrix/interpretations';
 export async function getStaticPaths() {
   const arcanos = await getCollection('arcanos');
   return arcanos.map((entry) => ({
-    params: { numero: String(entry.data.numero) },
+    params: { slug: ARCANO_SLUGS[entry.data.numero] },
     props: { entry },
   }));
 }
@@ -70,7 +71,6 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
   ogImage={ogImage}
   preloadImage={heroImage}
   showMobileStickyBar
-  noindex
 >
   <SchemaBreadcrumb slot="schema" items={breadcrumbItems} />
   <SchemaArticle
@@ -151,7 +151,7 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
                 numero={related.data.numero}
                 nombre={related.data.nombre}
                 description={related.data.metaDescription ?? `Descubre el significado del Arcano ${related.data.numero}.`}
-                href={`/arcanos/${related.data.numero}/`}
+                href={arcanoUrl(related.data.numero)}
                 heroImage={related.data.heroImage}
               />
             ))}
@@ -168,7 +168,7 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
         {
           allArcanos.map((a) => (
             <a
-              href={`/arcanos/${a.data.numero}/`}
+              href={arcanoUrl(a.data.numero)}
               aria-current={a.data.numero === numero ? 'page' : undefined}
               aria-label={`Arcano ${a.data.numero}: ${a.data.nombre}`}
               class={
@@ -185,10 +185,10 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
     </div>
 
     <nav class="flex items-center justify-between border-t border-surface-alt py-8" aria-label="Navegación entre arcanos">
-      <a href={`/arcanos/${prevEntry.data.numero}/`} class="font-medium text-primary hover:underline">
+      <a href={arcanoUrl(prevEntry.data.numero)} class="font-medium text-primary hover:underline">
         ← Arcano {prevEntry.data.numero}
       </a>
-      <a href={`/arcanos/${nextEntry.data.numero}/`} class="font-medium text-primary hover:underline">
+      <a href={arcanoUrl(nextEntry.data.numero)} class="font-medium text-primary hover:underline">
         Arcano {nextEntry.data.numero} →
       </a>
     </nav>

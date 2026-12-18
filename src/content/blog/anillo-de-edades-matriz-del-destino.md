@@ -3,7 +3,7 @@ slug: "anillo-de-edades-matriz-del-destino"
 title: "El Anillo de Edades en la Matriz del Destino: guía completa"
 metaDescription: "Qué es el anillo de edades en la tradición de la Matriz del Destino y en qué se diferencia de las posiciones fijas que calcula nuestra herramienta."
 publishDate: 2026-03-17
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["anillo de edades", "método"]
 featured: false
 heroImage: "/images/arcanos/arcano-10-la-rueda-de-la-fortuna-matriz-del-destino.webp"

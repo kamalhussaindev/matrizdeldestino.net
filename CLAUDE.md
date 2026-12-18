@@ -41,6 +41,10 @@ Do NOT build everything at once. Complete each milestone fully before starting t
 - The free instant result IS the ranking engine — monetize depth (PDF report, personalized reading), not access
 
 ## SEO Rules
+- Brand is "Matriz del Destino" (no "Arcania"); author byline is Kamal Hussain
+- Arcano numbering follows the Matriz del Destino system: 8 = La Justicia, 11 = La Fuerza (not Rider-Waite order)
+- Arcano pages live at /arcanos/arcano-{n}-{slug}/ — build links with arcanoUrl() from src/lib/arcanoUrl.ts
+- Every content page is indexable (only 404 is noindex); the sitemap lists every built page
 - All URLs, titles, headings, meta descriptions, and UI labels in Spanish
 - URL pattern: lowercase, hyphens, no dates, no query params for indexable pages
 - Schema on every page: Organization + WebSite sitewide; FAQPage on FAQ sections; SoftwareApplication on calculator pages; Article on content pages; BreadcrumbList on all non-home pages

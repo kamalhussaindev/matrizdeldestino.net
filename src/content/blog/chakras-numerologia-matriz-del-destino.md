@@ -3,7 +3,7 @@ slug: "chakras-numerologia-matriz-del-destino"
 title: "Los Chakras en la Matriz del Destino: significado y posiciones"
 metaDescription: "Cómo se calculan y se interpretan los siete chakras en la Matriz del Destino, y qué revelan sobre tu energía física, emocional y mental."
 publishDate: 2026-03-03
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["chakras", "numerología"]
 featured: false
 heroImage: "/images/arcanos/arcano-14-la-templanza-matriz-del-destino.webp"

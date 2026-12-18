@@ -1,3 +1,4 @@
+import { arcanoUrl } from '../../lib/arcanoUrl';
 import { useRef } from 'preact/hooks';
 import type { MatrixResult } from '../../lib/matrix/types';
 import { describePosition, getPositionFraming, type PositionKey } from '../../lib/matrix/interpretations';
@@ -98,7 +99,7 @@ export default function PositionBreakdown({ result, activeKey, onSelectKey }: Po
                 {[...new Set(item.values)].map((value) => (
                   <a
                     key={value}
-                    href={`/arcanos/${value}/`}
+                    href={arcanoUrl(value)}
                     class="rounded-full bg-surface-alt px-3 py-1 text-xs font-medium text-primary hover:bg-accent hover:text-ink"
                   >
                     Lee más sobre el Arcano {value} →
@@ -144,13 +145,13 @@ export default function PositionBreakdown({ result, activeKey, onSelectKey }: Po
             {result.positions.chakras.map((chakra) => (
               <li key={chakra.name} class="flex flex-wrap items-center gap-2 text-sm">
                 <span class="w-28 shrink-0 font-medium text-ink">{chakra.name}</span>
-                <a href={`/arcanos/${chakra.physical}/`} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
+                <a href={arcanoUrl(chakra.physical)} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
                   Físico {chakra.physical}
                 </a>
-                <a href={`/arcanos/${chakra.energy}/`} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
+                <a href={arcanoUrl(chakra.energy)} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
                   Energía {chakra.energy}
                 </a>
-                <a href={`/arcanos/${chakra.emotion}/`} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
+                <a href={arcanoUrl(chakra.emotion)} class="rounded-full bg-surface-alt px-2 py-0.5 text-xs text-primary hover:bg-accent hover:text-ink">
                   Emoción {chakra.emotion}
                 </a>
               </li>

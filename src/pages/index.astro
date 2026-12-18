@@ -10,13 +10,9 @@ import HowItWorks from '../components/content/HowItWorks.astro';
 import FaqAccordion from '../components/content/FaqAccordion.astro';
 import BlogStrip from '../components/content/BlogStrip.astro';
 import { homeFaq } from '../data/faq';
-import { INDEXABLE_BLOG_SLUGS } from '../data/indexable';
 
-// Only the indexable posts are linked from here: the homepage is the page we
-// want ranking, so its outbound links should feed the other 5 indexed pages,
-// not the noindexed archive.
+// Latest posts, newest first.
 const latestPosts = (await getCollection('blog'))
-  .filter((post) => INDEXABLE_BLOG_SLUGS.includes(post.slug))
   .sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf())
   .map((post) => ({
     title: post.data.title,
@@ -27,7 +23,7 @@ const latestPosts = (await getCollection('blog'))
 ---
 
 <BaseLayout
-  title="Matriz del Destino — Calculadora Gratis con los 22 Arcanos | Arcania"
+  title="Matriz del Destino — Calculadora Gratis con los 22 Arcanos"
   description="Calcula tu Matriz del Destino gratis con fecha de nacimiento. Descubre tus 22 arcanos, cola kármica, línea del amor y propósito de vida al instante."
   canonicalPath="/"
   hreflangEn="https://mymatrixofdestiny.com/"

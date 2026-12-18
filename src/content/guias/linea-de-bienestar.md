@@ -4,7 +4,7 @@ title: "Línea de Bienestar en la Matriz del Destino"
 metaDescription: "Qué es la línea de bienestar en la Matriz del Destino y cómo se relaciona con tus chakras y tu Punto E para leer tu equilibrio integral."
 keywords: ["línea de bienestar matriz del destino", "bienestar numerología", "chakras matriz del destino"]
 relatedGuias: ["que-es-la-matriz-del-destino"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-10
 ---
 

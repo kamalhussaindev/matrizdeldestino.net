@@ -3,7 +3,7 @@ slug: "cola-karmica-combinaciones-numeros"
 title: "Combinaciones de la Cola Kármica en la Matriz del Destino"
 metaDescription: "Descubre qué significa tu cola kármica según tus tres arcanos específicos. Guía completa con las combinaciones más comunes y cómo transformar cada patrón."
 publishDate: 2026-02-10
-author: "Equipo de Arcania"
+author: "Kamal Hussain"
 tags: ["cola kármica", "arcanos", "karma"]
 featured: true
 heroImage: "/images/guias/guia-cola-karmica-matriz-del-destino.webp"
@@ -46,7 +46,7 @@ Avance forzado sobre una ruptura no elaborada. En la familia hubo un derrumbe �
 
 **Por dónde empezar:** permítete detenerte sin considerarlo un fracaso. Este patrón se transforma bajando la velocidad, no cambiando de dirección.
 
-## 5. La Fuerza → La Justicia → El Sol (8 → 11 → 19)
+## 5. La Justicia → La Fuerza → El Sol (8 → 11 → 19)
 
 Contención al servicio de lo correcto. La herencia es una exigencia de justicia estricta; tú la sostienes aguantando —tragando enfado, sosteniendo a otros—, y lo que se ve es alguien fuerte, confiable y agotado.
 

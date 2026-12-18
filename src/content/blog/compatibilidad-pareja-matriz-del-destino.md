@@ -3,7 +3,7 @@ slug: "compatibilidad-pareja-matriz-del-destino"
 title: "Cómo usar la Matriz del Destino para entender tu relación de pareja"
 metaDescription: "Cómo comparar la Matriz del Destino de dos personas para entender la compatibilidad de pareja: qué significa compartir un arcano y qué hacer con las diferencias."
 publishDate: 2026-02-24
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["compatibilidad", "pareja"]
 featured: false
 heroImage: "/images/arcanos/arcano-6-los-enamorados-matriz-del-destino.webp"
@@ -17,7 +17,7 @@ No existe un "arcano de compatibilidad" único entre dos personas. Lo que hacemo
 
 ## Qué significa compartir un arcano
 
-Cuando dos personas comparten el mismo arcano en una posición clave, como el Punto E, suele indicar una afinidad natural en esa área de la vida: se reconocen fácilmente en esa energía compartida, casi sin necesidad de explicarla. Por ejemplo, dos personas con el [Arcano 6 (Los Enamorados)](/arcanos/6/) en su centro probablemente compartan una forma similar de tomar decisiones importantes desde el corazón, y de necesitar afinidad de valores para sentirse plenamente cómodas en la relación.
+Cuando dos personas comparten el mismo arcano en una posición clave, como el Punto E, suele indicar una afinidad natural en esa área de la vida: se reconocen fácilmente en esa energía compartida, casi sin necesidad de explicarla. Por ejemplo, dos personas con el [Arcano 6 (Los Enamorados)](/arcanos/arcano-6-los-enamorados/) en su centro probablemente compartan una forma similar de tomar decisiones importantes desde el corazón, y de necesitar afinidad de valores para sentirse plenamente cómodas en la relación.
 
 ## Un arcano distinto no significa incompatibilidad
 
