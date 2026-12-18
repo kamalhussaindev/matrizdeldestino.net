@@ -108,6 +108,11 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
       Arcano {numero} en la Matriz del Destino: {nombre}
     </h1>
 
+    <p class="mt-3 text-sm text-ink-muted">
+      Por <a href="/autor/kamal-hussain/" rel="author" class="font-medium hover:text-primary hover:underline">Kamal Hussain</a>
+      · Actualizado el <time datetime={(dateModified ?? CONTENT_UPDATED).toISOString()}>{new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(dateModified ?? CONTENT_UPDATED)}</time>
+    </p>
+
     <a
       href="/"
       class="mt-4 inline-block font-medium text-primary hover:underline"

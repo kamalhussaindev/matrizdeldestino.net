@@ -10,6 +10,12 @@ import HowItWorks from '../components/content/HowItWorks.astro';
 import FaqAccordion from '../components/content/FaqAccordion.astro';
 import BlogStrip from '../components/content/BlogStrip.astro';
 import { homeFaq } from '../data/faq';
+import RelatedCalculators from '../components/content/RelatedCalculators.astro';
+import { calculators } from '../data/calculators';
+import { arcanoUrl } from '../lib/arcanoUrl';
+
+const otherCalculators = calculators.filter((c) => c.slug !== 'matriz-del-destino');
+const arcanos = (await getCollection('arcanos')).sort((a, b) => a.data.numero - b.data.numero);
 
 // Latest posts, newest first.
 const latestPosts = (await getCollection('blog'))
@@ -46,7 +52,7 @@ const latestPosts = (await getCollection('blog'))
       <p class="hero-eyebrow">Gratis · Sin registro · Al instante</p>
 
       <h1 class="mt-5 font-heading text-3xl font-bold leading-tight text-white sm:text-4xl">
-        Descubre tu Matriz del Destino
+        Calcula tu Matriz del Destino gratis
       </h1>
 
       <p class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
@@ -61,6 +67,8 @@ const latestPosts = (await getCollection('blog'))
   </section>
 
   <RevealsGrid />
+
+  <RelatedCalculators items={otherCalculators} heading="Más calculadoras gratis" />
 
   <div class="pb-2">
     <ArcanoDelDia />
@@ -93,6 +101,34 @@ const latestPosts = (await getCollection('blog'))
     >
       Leer la guía completa →
     </a>
+    <p class="mt-6 text-sm text-ink-muted">
+      Escrito por <a href="/autor/kamal-hussain/" class="font-medium text-primary hover:underline">Kamal Hussain</a>,
+      creador de Matriz del Destino.
+    </p>
+  </section>
+
+  <section class="section max-w-5xl">
+    <p class="section-eyebrow text-center">Los 22 arcanos</p>
+    <h2 class="mt-3 text-center font-heading text-2xl font-bold text-ink sm:text-3xl">
+      Significado de cada arcano en la Matriz del Destino
+    </h2>
+    <ul class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+      {
+        arcanos.map((a) => (
+          <li>
+            <a
+              href={arcanoUrl(a.data.numero)}
+              class="flex items-center gap-3 rounded-xl border border-surface-alt bg-white px-3 py-2.5 text-sm font-medium text-ink hover:border-primary hover:text-primary"
+            >
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-surface-alt font-heading text-xs font-bold text-primary">
+                {a.data.numero}
+              </span>
+              {a.data.nombre}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
   </section>
 
   <FaqAccordion eyebrow="Dudas frecuentes" qa={homeFaq} />

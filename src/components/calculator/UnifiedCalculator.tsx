@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'preact/hooks';
 import type { TargetedEvent } from 'preact';
 import { calculate } from '../../lib/matrix/calculate';
+import { calculateCouple } from '../../lib/matrix/couple';
+import { COUPLE_THEMES } from '../../data/interpretations/coupleThemes';
 import type { MatrixResult } from '../../lib/matrix/types';
 import { getArcana, type PositionKey } from '../../lib/matrix/interpretations';
 import MatrixResults from './MatrixResults';
@@ -62,6 +64,57 @@ function buildComparison(a: MatrixResult, b: MatrixResult, nameA: string, nameB:
       : 'No comparten arcanos en sus posiciones principales, lo que sugiere una relación que crece sobre todo a través de la complementariedad de energías distintas.';
 
   return `${centralSentence} ${sharedSentence}`;
+}
+
+interface CoupleMatrixProps {
+  a: MatrixResult;
+  b: MatrixResult;
+  nameA: string;
+  nameB: string;
+}
+
+function CoupleMatrix({ a, b, nameA, nameB }: CoupleMatrixProps) {
+  const couple = calculateCouple(a, b);
+  const center = getArcana(couple.E);
+  const tail = couple.karmicTail;
+  const rows = [
+    {
+      title: `Energía de la pareja · Arcano ${couple.E} (${center.name})`,
+      text: COUPLE_THEMES[couple.E],
+    },
+    {
+      title: `Cola kármica de la pareja · ${tail.join('-')}`,
+      text: `Es el patrón que la pareja tiende a repetir y viene a sanar. El tema principal lo marca el Arcano ${tail[0]} (${getArcana(tail[0]).name}): conviene leer su significado y observar dónde aparece en su historia juntos.`,
+    },
+    {
+      title: `Dinero en pareja · Arcano ${couple.money} (${getArcana(couple.money).name})`,
+      text: `Es la energía con la que generan y administran recursos juntos. Funciona mejor cuando ambos se apoyan en las cualidades del Arcano ${couple.money} (${getArcana(couple.money).name}) en sus decisiones de dinero.`,
+    },
+  ];
+
+  return (
+    <div class="rounded-2xl border border-surface-alt bg-white p-6 shadow-sm sm:p-8">
+      <p class="text-sm font-medium text-ink-muted">Matriz de pareja de {nameA} y {nameB}</p>
+      <h2 class="mt-1 font-heading text-2xl font-bold text-ink sm:text-3xl">
+        Arcano {couple.E} · {center.name}
+      </h2>
+      <p class="mt-3 text-ink-muted">
+        La matriz de pareja suma cada posición de las dos matrices personales. Describe la energía que se crea
+        entre ustedes dos, más allá de cada uno por separado.
+      </p>
+      <div class="mt-6">
+        <MatrixChart positions={couple} activeKey={null} onSelect={() => {}} />
+      </div>
+      <div class="mt-6 flex flex-col gap-5">
+        {rows.map((row) => (
+          <div key={row.title}>
+            <h3 class="font-heading text-lg font-semibold text-ink">{row.title}</h3>
+            <p class="mt-1 text-ink-muted">{row.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
 }
 
 interface DateSelectsProps {
@@ -403,8 +456,10 @@ export default function UnifiedCalculator({ initialTab = 'personal' }: { initial
               </div>
             </div>
 
+            <CoupleMatrix a={compatResult.a} b={compatResult.b} nameA={nameA} nameB={nameB} />
+
             <div class="rounded-2xl border border-accent/40 bg-white p-6 shadow-sm sm:p-8">
-              <h2 class="font-heading text-xl font-bold text-ink">Su compatibilidad</h2>
+              <h2 class="font-heading text-xl font-bold text-ink">Lo que comparten</h2>
               <p class="mt-3 text-ink-muted">
                 {buildComparison(compatResult.a, compatResult.b, nameA, nameB)}
               </p>

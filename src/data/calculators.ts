@@ -20,7 +20,7 @@ export const calculators: CalculatorMeta[] = [
   {
     slug: 'compatibilidad',
     label: 'Compatibilidad de Pareja',
-    description: 'Compara tu matriz con la de tu pareja y descubre las energías compartidas.',
+    description: 'Calcula su matriz de pareja: la energía de la relación y lo que vienen a sanar juntos.',
     href: '/compatibilidad/',
     icon: 'users',
   },

@@ -128,7 +128,7 @@ export const compatFaq: FaqItem[] = [
   {
     question: '¿Cómo se calcula la compatibilidad en la Matriz del Destino?',
     answer:
-      'Calculamos la matriz de cada persona con su fecha de nacimiento y comparamos sus posiciones principales: el arcano central y los cuatro puntos del cuadrado personal. Los arcanos compartidos y las energías complementarias describen la dinámica de la pareja.',
+      'Calculamos la matriz de cada persona con su fecha de nacimiento y, a partir de ellas, la matriz de pareja: cada posición es la suma de la misma posición en las dos matrices, reducida a un arcano del 1 al 22. Su centro describe la energía de la relación, su cola kármica lo que vienen a sanar juntos y su punto del dinero cómo manejan los recursos en común.',
   },
   {
     question: '¿Sirve para amistades, familia o socios?',
@@ -139,6 +139,11 @@ export const compatFaq: FaqItem[] = [
     question: '¿Si no compartimos arcanos somos incompatibles?',
     answer:
       'No. Energías distintas suelen aportar equilibrio. La compatibilidad describe cómo se relacionan dos personas, no si una relación funcionará o no.',
+  },
+  {
+    question: '¿Qué es la matriz de pareja?',
+    answer:
+      'Es una tercera matriz que nace de sumar las dos matrices personales. No describe a ninguno de los dos por separado, sino la energía que se crea entre ustedes: el tipo de relación que forman, sus retos en común y sus fortalezas como equipo.',
   },
   {
     question: '¿Es gratis?',
