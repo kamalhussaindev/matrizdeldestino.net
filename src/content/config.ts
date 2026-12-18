@@ -22,6 +22,7 @@ const arcanos = defineCollection({
     keywords: z.array(z.string()).default([]),
     relatedArcanos: z.array(z.number().int().min(1).max(22)).default([]),
     datePublished: z.coerce.date().default(SITE_LAUNCH_DATE),
+    dateModified: z.coerce.date().optional(),
     heroImage: z.string().optional(),
     faqs: z.array(z.object({ question: z.string(), answer: z.string() })).default([]),
   }),

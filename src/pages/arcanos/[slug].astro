@@ -35,11 +35,12 @@ const POSITION_SECTIONS = [
 
 const { entry } = Astro.props;
 const { Content, headings } = await render(entry);
-const { numero, nombre, metaDescription, relatedArcanos, datePublished, heroImage, faqs } = entry.data;
+const { numero, nombre, metaDescription, relatedArcanos, datePublished, dateModified, heroImage, faqs } = entry.data;
 
 const tocHeadings = [
   ...headings.filter((h) => h.depth === 2),
   { depth: 2, slug: 'en-cada-posicion-de-la-matriz', text: 'En cada posición de la matriz' },
+  ...(faqs.length > 0 ? [{ depth: 2, slug: 'preguntas-frecuentes', text: 'Preguntas frecuentes' }] : []),
 ];
 
 const fullTitle = `Arcano ${numero} ${nombre}: Significado Completo | Matriz del Destino`;
@@ -79,7 +80,7 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
     headline={title}
     description={description}
     datePublished={datePublished}
-    dateModified={CONTENT_UPDATED}
+    dateModified={dateModified ?? CONTENT_UPDATED}
     image={heroImage ? new URL(heroImage, Astro.site).toString() : undefined}
   />
   {faqs.length > 0 && <SchemaFAQ slot="schema" qa={faqs} />}
@@ -141,6 +142,22 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
         }
       </div>
     </section>
+
+    {
+      faqs.length > 0 && (
+        <section class="py-12">
+          <h2 id="preguntas-frecuentes" class="font-heading text-2xl font-bold text-ink">Preguntas frecuentes</h2>
+          <div class="mt-6 flex flex-col gap-6">
+            {faqs.map((faq) => (
+              <div>
+                <h3 class="font-heading text-lg font-semibold text-ink">{faq.question}</h3>
+                <p class="mt-2 text-ink-muted">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )
+    }
 
     {
       relatedEntries.length > 0 && (
