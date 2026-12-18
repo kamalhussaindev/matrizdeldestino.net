@@ -1,0 +1,26 @@
+// One-line theme for each arcano as the central energy (E) of a couple matrix.
+// Matriz order: 8 = La Justicia, 11 = La Fuerza.
+export const COUPLE_THEMES: Record<number, string> = {
+  1: 'Una pareja que inicia cosas: juntos tienen ideas, se animan a empezar proyectos y se impulsan a actuar. El reto es terminar lo que empiezan.',
+  2: 'Una pareja de complicidad silenciosa: se entienden sin palabras y comparten un mundo interior profundo. El reto es decir en voz alta lo que sienten.',
+  3: 'Una pareja fértil y cálida: juntos crean hogar, abundancia, proyectos e incluso familia. El reto es cuidarse sin caer en el exceso.',
+  4: 'Una pareja que construye: estabilidad, patrimonio y planes a largo plazo. El reto es repartir el mando y no volverse rígidos.',
+  5: 'Una pareja que aprende junta: comparten valores, tradiciones y ganas de crecer. El reto es no imponerse reglas ni sermonearse.',
+  6: 'Una pareja unida por la elección y el amor: hay atracción, belleza y deseo de estar juntos. El reto es elegirse cada día con libertad.',
+  7: 'Una pareja en movimiento: viajes, metas y conquistas compartidas. El reto es no correr tanto que se olviden de disfrutar el camino.',
+  8: 'Una pareja que busca equilibrio y honestidad: acuerdos claros y trato justo. El reto es no convertir la relación en un tribunal.',
+  9: 'Una pareja profunda y reflexiva: se dan espacio y conversan de lo importante. El reto es no aislarse el uno del otro.',
+  10: 'Una pareja de ciclos y buena fortuna: su encuentro tiene algo de destino y la vida juntos cambia a menudo. El reto es sostenerse en las épocas bajas.',
+  11: 'Una pareja fuerte y apasionada: juntos superan obstáculos que solos no podrían. El reto es no competir ni agotarse.',
+  12: 'Una pareja que ve la vida desde otro ángulo: sensibilidad, servicio y creatividad. El reto es no sacrificarse de más por el otro.',
+  13: 'Una pareja transformadora: la relación los cambia profundamente a los dos. El reto es renovarse juntos en lugar de romper.',
+  14: 'Una pareja armoniosa y sanadora: se calman y se cuidan mutuamente. El reto es no evitar las conversaciones difíciles.',
+  15: 'Una pareja magnética: hay pasión, deseo y talento para generar dinero juntos. El reto es no caer en celos, control o dependencia.',
+  16: 'Una pareja que construye sobre la verdad: viven cambios bruscos que los obligan a reconstruir. El reto es construir sin orgullo.',
+  17: 'Una pareja que se inspira: juntos brillan, crean y se apoyan en sus sueños. El reto es no idealizarse y aceptarse con sus sombras.',
+  18: 'Una pareja intuitiva y emocional: conexión profunda y mucha sensibilidad. El reto es hablar de los miedos antes de que crezcan.',
+  19: 'Una pareja luminosa: alegría, éxito y ganas de compartir la vida con otros. El reto es dejar que los dos brillen por igual.',
+  20: 'Una pareja ligada a la familia: juntos sanan historias de sus linajes y forman un hogar con raíces. El reto es no repetir patrones heredados.',
+  21: 'Una pareja expansiva: viajes, otras culturas y proyectos amplios. El reto es echar raíces sin perder la libertad.',
+  22: 'Una pareja libre y espontánea: aventura, juego y nuevos comienzos. El reto es comprometerse con lo que construyen.',
+};

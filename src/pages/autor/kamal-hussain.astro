@@ -1,0 +1,87 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/layout/Breadcrumbs.astro';
+import SchemaBreadcrumb from '../../components/seo/SchemaBreadcrumb.astro';
+
+const breadcrumbItems = [{ label: 'Kamal Hussain' }];
+const pageUrl = new URL('/autor/kamal-hussain/', Astro.site).toString();
+
+const guias = (await getCollection('guias')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es'));
+const posts = (await getCollection('blog')).sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf());
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: pageUrl,
+  mainEntity: {
+    '@type': 'Person',
+    name: 'Kamal Hussain',
+    url: pageUrl,
+    jobTitle: 'Creador y editor de Matriz del Destino',
+    knowsAbout: ['Matriz del Destino', 'Numerología', 'Arcanos mayores del tarot'],
+    sameAs: ['https://github.com/kamalhussaindev'],
+    worksFor: {
+      '@type': 'Organization',
+      name: 'Matriz del Destino',
+      url: new URL('/', Astro.site).toString(),
+    },
+  },
+};
+---
+
+<BaseLayout
+  title="Kamal Hussain, autor de Matriz del Destino"
+  description="Conoce a Kamal Hussain, creador y editor de Matriz del Destino: quién está detrás de las calculadoras, las guías y las interpretaciones de los 22 arcanos."
+>
+  <SchemaBreadcrumb slot="schema" items={breadcrumbItems} />
+  <script slot="schema" type="application/ld+json" is:inline set:html={JSON.stringify(personSchema)} />
+
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <article class="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+    <h1 class="font-heading text-3xl font-bold text-ink sm:text-5xl">Kamal Hussain, autor de Matriz del Destino</h1>
+
+    <div class="mt-6 flex flex-col gap-4 text-ink-muted">
+      <p>
+        Soy Kamal Hussain, creador y editor de Matriz del Destino. Construí este sitio porque no encontraba en
+        español una calculadora de la Matriz del Destino que fuera gratuita, precisa y fácil de entender, con
+        interpretaciones escritas con cuidado en lugar de textos genéricos.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Qué hago en este sitio</h2>
+      <p>
+        Me encargo de las calculadoras y del contenido. Las calculadoras siguen el método de Natalia Ladini y
+        están verificadas con pruebas automáticas: comparamos los resultados con otras calculadoras
+        reconocidas usando fechas reales, y corregimos cualquier diferencia antes de publicar. Las guías y las
+        páginas de los 22 arcanos se escriben a partir de la tradición del tarot de Marsella y del método
+        original de la Matriz del Destino.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Cómo trabajo el contenido</h2>
+      <ul class="list-disc pl-6">
+        <li>Uso la numeración de la Matriz del Destino: el 8 es La Justicia y el 11 es La Fuerza.</li>
+        <li>Cada ejemplo con fechas está calculado y comprobado con la misma lógica de la calculadora.</li>
+        <li>Explico los límites del método con honestidad: es una herramienta de autoconocimiento, no una predicción.</li>
+        <li>El resultado básico siempre es gratis y sin registro.</li>
+      </ul>
+      <p>
+        Puedes leer más sobre el enfoque en la página de
+        <a href="/metodo/" class="font-medium text-primary hover:underline">nuestro método</a> y en
+        <a href="/sobre-nosotros/" class="font-medium text-primary hover:underline">sobre nosotros</a>. Si
+        encuentras un error o tienes una sugerencia, escríbeme desde la
+        <a href="/contacto/" class="font-medium text-primary hover:underline">página de contacto</a>.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Guías escritas por Kamal Hussain</h2>
+      <ul class="list-disc pl-6">
+        {guias.map((g) => <li><a href={`/guias/${g.slug}/`} class="font-medium text-primary hover:underline">{g.data.title}</a></li>)}
+      </ul>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Artículos recientes</h2>
+      <ul class="list-disc pl-6">
+        {posts.slice(0, 8).map((p) => <li><a href={`/blog/${p.slug}/`} class="font-medium text-primary hover:underline">{p.data.title}</a></li>)}
+      </ul>
+    </div>
+  </article>
+</BaseLayout>

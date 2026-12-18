@@ -4,7 +4,7 @@ import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
 import SchemaBreadcrumb from '../components/seo/SchemaBreadcrumb.astro';
 
 const breadcrumbItems = [{ label: 'Privacidad' }];
-const lastUpdated = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(new Date('2026-01-01'));
+const lastUpdated = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(new Date('2026-12-18'));
 ---
 
 <BaseLayout
@@ -20,6 +20,13 @@ const lastUpdated = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(
     <p class="mt-2 text-sm text-ink-muted">Última actualización: {lastUpdated}</p>
 
     <div class="mt-6 flex flex-col gap-4 text-ink-muted">
+      <h2 class="font-heading text-2xl font-bold text-ink">Responsable del sitio</h2>
+      <p>
+        Matriz del Destino es un proyecto independiente de Kamal Hussain. Para cualquier consulta sobre
+        privacidad puedes escribir a
+        <a href="mailto:hola@matrizdeldestino.net" class="font-medium text-primary hover:underline">hola@matrizdeldestino.net</a>.
+      </p>
+
       <h2 class="font-heading text-2xl font-bold text-ink">Estado actual de la recopilación de datos</h2>
       <p>
         Actualmente, el formulario del informe PDF no transmite ni almacena direcciones de correo
@@ -47,14 +54,42 @@ const lastUpdated = new Intl.DateTimeFormat('es', { dateStyle: 'long' }).format(
         Si están habilitadas, usamos herramientas de analítica agregada (como Google Analytics)
         únicamente para entender de forma agregada cómo se usa el sitio —qué páginas se visitan más,
         desde qué dispositivos— y así poder mejorarlo. El sitio funciona igual si están desactivadas. No
-        usamos esta información para identificarte individualmente ni para fines publicitarios de
-        terceros.
+        usamos esta información para identificarte individualmente.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Publicidad</h2>
+      <p>
+        Para mantener las calculadoras gratuitas, en el futuro podremos mostrar anuncios en algunas páginas
+        de contenido (nunca en las calculadoras) a través de Google AdSense. Google y otros proveedores
+        externos usan cookies para mostrar anuncios basados en tus visitas anteriores a este y otros sitios
+        web. La cookie de publicidad de Google permite a Google y a sus socios mostrarte anuncios según tu
+        navegación.
+      </p>
+      <p>
+        Puedes desactivar la publicidad personalizada en la
+        <a href="https://adssettings.google.com/" class="font-medium text-primary hover:underline" rel="noopener">configuración de anuncios de Google</a>,
+        o desactivar las cookies de otros proveedores en
+        <a href="https://www.aboutads.info/choices/" class="font-medium text-primary hover:underline" rel="noopener">aboutads.info</a>.
+        Más información en la página de Google sobre
+        <a href="https://policies.google.com/technologies/ads?hl=es" class="font-medium text-primary hover:underline" rel="noopener">cómo usa Google las cookies en publicidad</a>.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Si nos escribes</h2>
+      <p>
+        Si nos envías un correo, usamos tu dirección y tu mensaje solo para responderte. No los añadimos a
+        listas de correo ni los compartimos con terceros.
+      </p>
+
+      <h2 class="font-heading text-2xl font-bold text-ink">Menores de edad</h2>
+      <p>
+        Este sitio no está dirigido a menores de 13 años y no recopilamos a sabiendas datos de menores.
       </p>
 
       <h2 class="font-heading text-2xl font-bold text-ink">Tus derechos</h2>
       <p>
-        Como no recopilamos ni almacenamos datos personales identificables, no tenemos datos tuyos que
-        corregir o eliminar. Si tienes alguna duda sobre esta política, escríbenos a través de nuestra
+        Puedes pedirnos en cualquier momento que te digamos qué datos tuyos tenemos, que los corrijamos o
+        que los eliminemos. Como el cálculo ocurre en tu navegador, normalmente el único dato que podríamos
+        tener es un correo que nos hayas enviado. Escríbenos a través de nuestra
         <a href="/contacto/" class="font-medium text-primary hover:underline">página de contacto</a>.
       </p>
 
