@@ -8,9 +8,7 @@ export interface CalculatorMeta {
   icon: IconName;
 }
 
-// Single source of truth for the calculators we promote. Both now live on
-// the homepage — the old /matriz-del-destino/ URLs 301 to it (public/_redirects)
-// — so these link straight to the live destination rather than through a hop.
+// Single source of truth for the calculators we promote.
 export const calculators: CalculatorMeta[] = [
   {
     slug: 'matriz-del-destino',
@@ -23,7 +21,28 @@ export const calculators: CalculatorMeta[] = [
     slug: 'compatibilidad',
     label: 'Compatibilidad de Pareja',
     description: 'Compara tu matriz con la de tu pareja y descubre las energías compartidas.',
-    href: '/?tab=compatibilidad',
+    href: '/compatibilidad/',
     icon: 'users',
+  },
+  {
+    slug: 'arcano-de-nacimiento',
+    label: 'Arcano de Nacimiento',
+    description: 'Descubre el arcano mayor que te acompaña toda la vida según tu fecha de nacimiento.',
+    href: '/arcano-de-nacimiento/',
+    icon: 'star',
+  },
+  {
+    slug: 'arcano-del-ano',
+    label: 'Arcano del Año 2027',
+    description: 'Calcula qué arcano rige tu año 2027 y qué energía trae para ti.',
+    href: '/arcano-del-ano/',
+    icon: 'compass',
+  },
+  {
+    slug: 'matriz-infantil',
+    label: 'Matriz Infantil',
+    description: 'Los talentos naturales y el propósito de tu hijo/a con la Matriz del Destino.',
+    href: '/matriz-del-destino/matriz-infantil/',
+    icon: 'child',
   },
 ];

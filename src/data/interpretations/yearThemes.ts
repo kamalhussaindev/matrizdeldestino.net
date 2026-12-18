@@ -1,0 +1,26 @@
+// One-line theme for each arcano when it rules a calendar year
+// (used by the Arcano del año calculator). Matriz order: 8 = La Justicia, 11 = La Fuerza.
+export const YEAR_THEMES: Record<number, string> = {
+  1: 'Un año para empezar: lanzar proyectos, tomar la iniciativa y confiar en tus propias habilidades para crear algo desde cero.',
+  2: 'Un año de intuición y pausa: escuchar más de lo que hablas, estudiar, observar y dejar que las respuestas lleguen a su tiempo.',
+  3: 'Un año fértil y creativo: crecen los proyectos, la vida afectiva y la abundancia cuando te permites disfrutar y cuidar lo que siembras.',
+  4: 'Un año para construir estructura: ordenar finanzas, asumir responsabilidades y poner bases firmes que te den estabilidad duradera.',
+  5: 'Un año de aprendizaje y guía: formarte, buscar maestros, compartir lo que sabes y revisar las creencias que heredaste.',
+  6: 'Un año de elecciones del corazón: decisiones importantes en el amor y en tus vínculos, donde conviene elegir desde lo que de verdad valoras.',
+  7: 'Un año de avance y movimiento: viajes, cambios de rumbo y metas que se alcanzan con disciplina y dirección clara.',
+  8: 'Un año de equilibrio y consecuencias: ordenar asuntos legales o pendientes, actuar con honestidad y recoger lo que sembraste.',
+  9: 'Un año de introspección: bajar el ritmo, buscar sentido, estudiar a fondo y tomar distancia de lo que ya no te representa.',
+  10: 'Un año de giros y oportunidades: la suerte se mueve y conviene aprovechar los ciclos nuevos sin aferrarte a lo que termina.',
+  11: 'Un año de fuerza interior: sostener metas exigentes con calma, cuidar tu energía física y dominar los impulsos sin reprimirlos.',
+  12: 'Un año para mirar distinto: pausas obligadas o esperas que, bien vividas, te regalan una perspectiva nueva y más sabia.',
+  13: 'Un año de transformación profunda: cerrar ciclos, soltar lo que ya cumplió su función y abrir espacio para algo completamente nuevo.',
+  14: 'Un año de armonía y paciencia: integrar lo vivido, sanar, encontrar el punto medio y avanzar paso a paso sin excesos.',
+  15: 'Un año de deseo y poder personal: mucha energía para lograr metas materiales, siempre que no te ate a excesos ni dependencias.',
+  16: 'Un año de cambios bruscos: estructuras que caen para liberar espacio. Lo que se derrumba suele ser lo que ya no se sostenía.',
+  17: 'Un año de esperanza y renovación: inspiración, proyectos creativos y la sensación de volver a confiar en el futuro.',
+  18: 'Un año de emociones intensas: escuchar tus miedos y tu intuición, aclarar malentendidos y no decidir desde la confusión.',
+  19: 'Un año luminoso: éxito, visibilidad, alegría y logros que se comparten, sobre todo si actúas con autenticidad y generosidad.',
+  20: 'Un año de renacimiento: despertar a una vocación, reconciliarte con tu historia familiar y responder a un llamado que ya no puedes ignorar.',
+  21: 'Un año de culminación: cerrar un gran ciclo, recibir reconocimiento y expandir tus horizontes, incluso más allá de tu país.',
+  22: 'Un año de libertad y comienzos sin mapa: aventuras, decisiones espontáneas y la oportunidad de reinventarte con ligereza.',
+};

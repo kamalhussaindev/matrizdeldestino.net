@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
+import SchemaBreadcrumb from '../components/seo/SchemaBreadcrumb.astro';
+import SchemaFAQ from '../components/seo/SchemaFAQ.astro';
+import SchemaSoftwareApp from '../components/seo/SchemaSoftwareApp.astro';
+import FaqAccordion from '../components/content/FaqAccordion.astro';
+import RelatedCalculators from '../components/content/RelatedCalculators.astro';
+import UnifiedCalculator from '../components/calculator/UnifiedCalculator';
+import { compatFaq } from '../data/faq';
+import { calculators } from '../data/calculators';
+
+const breadcrumbItems = [{ label: 'Compatibilidad' }];
+const relatedCalculators = calculators.filter((c) => c.slug !== 'compatibilidad');
+---
+
+<BaseLayout
+  title="Matriz del Destino Compatibilidad de Pareja: Calculadora Gratis"
+  description="Calcula gratis la compatibilidad de pareja con la Matriz del Destino. Compara dos fechas de nacimiento y descubre sus arcanos compartidos y energías complementarias."
+>
+  <SchemaBreadcrumb slot="schema" items={breadcrumbItems} />
+  <SchemaFAQ slot="schema" qa={compatFaq} />
+  <SchemaSoftwareApp
+    slot="schema"
+    name="Calculadora de Compatibilidad de la Matriz del Destino"
+    description="Calculadora gratuita que compara la Matriz del Destino de dos personas para describir su compatibilidad."
+  />
+
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h1 class="font-heading text-4xl font-bold text-ink sm:text-5xl">Matriz del Destino: compatibilidad de pareja</h1>
+    <p class="mt-4 text-lg text-ink-muted">
+      Introduce las dos fechas de nacimiento y compara sus matrices: el arcano central de cada persona,
+      los arcanos que comparten y cómo se complementan sus energías.
+    </p>
+  </div>
+
+  <div class="mx-auto mt-8 max-w-3xl px-4 sm:px-6">
+    <UnifiedCalculator client:load initialTab="compatibilidad" />
+  </div>
+
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h2 class="font-heading text-2xl font-bold text-ink sm:text-3xl">Cómo leer la compatibilidad en la Matriz del Destino</h2>
+    <div class="mt-4 flex flex-col gap-4 text-ink-muted">
+      <p>
+        La comparación parte de las posiciones principales de cada matriz: los cuatro puntos del cuadrado
+        personal y el arcano central, que describe la zona de confort de cada persona. Cuando dos personas
+        comparten arcanos, suelen reconocerse con facilidad en esa energía. Cuando sus arcanos son
+        distintos, la relación tiende a crecer por complementariedad.
+      </p>
+      <p>
+        Para entender cada número de tu resultado, consulta el significado de los
+        <a href="/arcanos/" class="font-medium text-primary hover:underline">22 arcanos</a> o lee la guía
+        <a href="/guias/como-leer-la-matriz-del-destino/" class="font-medium text-primary hover:underline">cómo leer la Matriz del Destino</a>.
+      </p>
+    </div>
+  </section>
+
+  <FaqAccordion qa={compatFaq} />
+  <RelatedCalculators items={relatedCalculators} />
+</BaseLayout>
