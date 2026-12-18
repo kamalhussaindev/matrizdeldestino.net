@@ -1,7 +1,7 @@
 # Cloudflare Pages redirects. The homepage is now the calculator, so both
 # former calculator URLs fold into it — one strong page instead of two.
 /matriz-del-destino/               /                        301
-/matriz-del-destino/compatibilidad/ /?tab=compatibilidad    301
+/matriz-del-destino/compatibilidad/ /compatibilidad/         301
 
 # Arcano pages moved to keyword URLs (8 = La Justicia, 11 = La Fuerza in the Matriz system).
 /arcanos/1/ /arcanos/arcano-1-el-mago/ 301

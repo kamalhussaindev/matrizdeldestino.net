@@ -73,3 +73,75 @@ export const childFaq: FaqItem[] = [
       'Sí, puedes calcular la matriz de cada uno de tus hijos las veces que quieras; el cálculo es gratuito y no requiere registro ni límite de usos.',
   },
 ];
+
+export const birthArcanoFaq: FaqItem[] = [
+  {
+    question: '¿Qué es el arcano de nacimiento?',
+    answer:
+      'Es el arcano mayor del tarot que se obtiene a partir de tu fecha de nacimiento completa. Se interpreta como la energía de fondo que te acompaña toda la vida: tus talentos naturales y los aprendizajes que se repiten.',
+  },
+  {
+    question: '¿Cómo saber cuál es mi arcano de nacimiento?',
+    answer:
+      'Suma tu día, tu mes y tu año de nacimiento como números completos. Después suma los dígitos del total hasta obtener un número entre 1 y 22. Por ejemplo, 15 de julio de 1990: 15 + 7 + 1990 = 2012, y 2 + 0 + 1 + 2 = 5, El Hierofante.',
+  },
+  {
+    question: '¿Es lo mismo que el arcano central de la Matriz del Destino?',
+    answer:
+      'No. El arcano de nacimiento resume la fecha completa en un solo número. La Matriz del Destino usa por separado el día, el mes y el año para construir un octagrama con más de 20 posiciones, y su arcano central se calcula de otra forma.',
+  },
+  {
+    question: '¿Por qué otras páginas me dan un arcano distinto?',
+    answer:
+      'Hay varias corrientes. Algunas suman todos los dígitos de la fecha por separado y otras suman el día, el mes y el año completos, que es el método que usamos aquí. Los dos son válidos dentro de su tradición, pero pueden dar resultados diferentes.',
+  },
+  {
+    question: '¿Mi fecha de nacimiento se guarda en algún sitio?',
+    answer: 'No. El cálculo se hace en tu navegador y tu fecha nunca se envía a ningún servidor.',
+  },
+];
+
+export const yearArcanoFaq: FaqItem[] = [
+  {
+    question: '¿Qué es el arcano del año?',
+    answer:
+      'Es el arcano mayor que marca la energía de un año concreto para ti. Se calcula con tu día y mes de nacimiento más el año que quieres consultar, así que cambia cada año.',
+  },
+  {
+    question: '¿Cómo calcular mi arcano del año 2027?',
+    answer:
+      'Suma tu día de nacimiento, tu mes de nacimiento y 2027. Después suma los dígitos del resultado hasta llegar a un número entre 1 y 22. Por ejemplo, 15 de julio: 15 + 7 + 2027 = 2049, y 2 + 0 + 4 + 9 = 15, El Diablo.',
+  },
+  {
+    question: '¿Desde cuándo rige el arcano del año?',
+    answer:
+      'Hay dos lecturas habituales: del 1 de enero al 31 de diciembre, o de un cumpleaños al siguiente. Muchas personas notan su energía con más fuerza a partir de su cumpleaños.',
+  },
+  {
+    question: '¿Qué pasa si me sale un arcano difícil, como La Torre o La Muerte?',
+    answer:
+      'Ningún arcano es una sentencia. La Torre y La Muerte hablan de cambios y cierres de ciclo, que suelen abrir espacio para algo mejor. Úsalo como una guía para reflexionar, no como una predicción.',
+  },
+];
+
+export const compatFaq: FaqItem[] = [
+  {
+    question: '¿Cómo se calcula la compatibilidad en la Matriz del Destino?',
+    answer:
+      'Calculamos la matriz de cada persona con su fecha de nacimiento y comparamos sus posiciones principales: el arcano central y los cuatro puntos del cuadrado personal. Los arcanos compartidos y las energías complementarias describen la dinámica de la pareja.',
+  },
+  {
+    question: '¿Sirve para amistades, familia o socios?',
+    answer:
+      'Sí. Aunque la usamos sobre todo para parejas, la misma comparación funciona para cualquier vínculo cercano: amistades, hermanos, padres e hijos o socios de trabajo.',
+  },
+  {
+    question: '¿Si no compartimos arcanos somos incompatibles?',
+    answer:
+      'No. Energías distintas suelen aportar equilibrio. La compatibilidad describe cómo se relacionan dos personas, no si una relación funcionará o no.',
+  },
+  {
+    question: '¿Es gratis?',
+    answer: 'Sí, el cálculo de compatibilidad es 100% gratis, sin registro, y se hace en tu navegador.',
+  },
+];

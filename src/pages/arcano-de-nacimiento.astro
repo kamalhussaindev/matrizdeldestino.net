@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
+import SchemaBreadcrumb from '../components/seo/SchemaBreadcrumb.astro';
+import SchemaFAQ from '../components/seo/SchemaFAQ.astro';
+import SchemaSoftwareApp from '../components/seo/SchemaSoftwareApp.astro';
+import FaqAccordion from '../components/content/FaqAccordion.astro';
+import RelatedCalculators from '../components/content/RelatedCalculators.astro';
+import ArcanoCalculator from '../components/calculator/ArcanoCalculator';
+import { birthArcanoFaq } from '../data/faq';
+import { calculators } from '../data/calculators';
+import { getArcana } from '../lib/matrix/interpretations';
+import { arcanoUrl } from '../lib/arcanoUrl';
+
+const breadcrumbItems = [{ label: 'Arcano de nacimiento' }];
+const relatedCalculators = calculators.filter((c) => c.slug !== 'arcano-de-nacimiento');
+const arcanos = Array.from({ length: 22 }, (_, i) => ({ n: i + 1, ...getArcana(i + 1) }));
+---
+
+<BaseLayout
+  title="Arcano de Nacimiento: Calculadora Gratis | Matriz del Destino"
+  description="¿Cuál es tu arcano de nacimiento? Calcúlalo gratis con tu fecha de nacimiento y descubre su significado en el amor, el trabajo y tu propósito de vida."
+>
+  <SchemaBreadcrumb slot="schema" items={breadcrumbItems} />
+  <SchemaFAQ slot="schema" qa={birthArcanoFaq} />
+  <SchemaSoftwareApp
+    slot="schema"
+    name="Calculadora de Arcano de Nacimiento"
+    description="Calculadora gratuita que obtiene tu arcano mayor de nacimiento a partir de tu fecha de nacimiento."
+  />
+
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h1 class="font-heading text-3xl font-bold text-ink sm:text-5xl">Calculadora de Arcano de Nacimiento</h1>
+    <p class="mt-4 text-lg text-ink-muted">
+      Tu arcano de nacimiento es el arcano mayor que resume tu fecha de nacimiento completa. Elige tu
+      fecha y descubre al instante cuál es, qué dice de tus talentos y qué conviene trabajar.
+    </p>
+  </div>
+
+  <div class="mx-auto mt-8 max-w-3xl px-4 sm:px-6">
+    <ArcanoCalculator client:visible mode="nacimiento" />
+  </div>
+
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h2 class="font-heading text-2xl font-bold text-ink sm:text-3xl">Cómo saber tu arcano de nacimiento</h2>
+    <div class="mt-4 flex flex-col gap-4 text-ink-muted">
+      <p>El cálculo es sencillo y puedes hacerlo a mano en un minuto:</p>
+      <ol class="list-decimal space-y-2 pl-6">
+        <li>Suma tu día, tu mes y tu año de nacimiento como números completos.</li>
+        <li>Suma los dígitos del resultado.</li>
+        <li>Si el número sigue siendo mayor que 22, vuelve a sumar sus dígitos.</li>
+        <li>El número final, entre 1 y 22, es tu arcano de nacimiento.</li>
+      </ol>
+      <p>
+        <strong class="text-ink">Ejemplo:</strong> 15 de julio de 1990 → 15 + 7 + 1990 = 2012 → 2 + 0 + 1 + 2 =
+        5. El arcano de nacimiento es el 5, El Hierofante.
+      </p>
+      <p>
+        Usamos la numeración de la Matriz del Destino, en la que el 8 es La Justicia y el 11 es La Fuerza.
+        Si quieres ver cómo actúan todos tus arcanos juntos, prueba la
+        <a href="/" class="font-medium text-primary hover:underline">calculadora de la Matriz del Destino</a>,
+        que usa tu día, mes y año por separado para construir un mapa completo.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
+    <h2 class="text-center font-heading text-2xl font-bold text-ink sm:text-3xl">Los 22 arcanos de nacimiento</h2>
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        arcanos.map((a) => (
+          <li class="rounded-xl border border-surface-alt bg-white p-4">
+            <a href={arcanoUrl(a.n)} class="font-heading font-semibold text-primary hover:underline">
+              Arcano {a.n}: {a.name}
+            </a>
+            <p class="mt-1 text-sm text-ink-muted">{a.general}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <FaqAccordion qa={birthArcanoFaq} />
+  <RelatedCalculators items={relatedCalculators} />
+
+  <section class="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+    <p class="rounded-xl bg-surface-alt px-5 py-4 text-sm text-ink-muted">
+      Esta calculadora es una herramienta de autoconocimiento y reflexión, no una predicción ni un
+      diagnóstico.
+    </p>
+  </section>
+</BaseLayout>

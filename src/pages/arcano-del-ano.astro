@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/layout/Breadcrumbs.astro';
+import SchemaBreadcrumb from '../components/seo/SchemaBreadcrumb.astro';
+import SchemaFAQ from '../components/seo/SchemaFAQ.astro';
+import SchemaSoftwareApp from '../components/seo/SchemaSoftwareApp.astro';
+import FaqAccordion from '../components/content/FaqAccordion.astro';
+import RelatedCalculators from '../components/content/RelatedCalculators.astro';
+import ArcanoCalculator from '../components/calculator/ArcanoCalculator';
+import { yearArcanoFaq } from '../data/faq';
+import { calculators } from '../data/calculators';
+import { getArcana } from '../lib/matrix/interpretations';
+import { arcanoUrl } from '../lib/arcanoUrl';
+import { YEAR_THEMES } from '../data/interpretations/yearThemes';
+
+// The year this page targets. Bump each December (search demand for
+// "arcano <año>" peaks in December and January).
+const TARGET_YEAR = 2027;
+
+const breadcrumbItems = [{ label: `Arcano del año ${TARGET_YEAR}` }];
+const relatedCalculators = calculators.filter((c) => c.slug !== 'arcano-del-ano');
+const arcanos = Array.from({ length: 22 }, (_, i) => ({ n: i + 1, name: getArcana(i + 1).name, theme: YEAR_THEMES[i + 1] }));
+---
+
+<BaseLayout
+  title={`Arcano ${TARGET_YEAR}: Calcula tu Arcano del Año Gratis | Matriz del Destino`}
+  description={`¿Qué arcano te toca en ${TARGET_YEAR}? Calcula gratis tu arcano del año con tu fecha de nacimiento y descubre qué energía trae para el amor, el trabajo y tu crecimiento.`}
+>
+  <SchemaBreadcrumb slot="schema" items={breadcrumbItems} />
+  <SchemaFAQ slot="schema" qa={yearArcanoFaq} />
+  <SchemaSoftwareApp
+    slot="schema"
+    name={`Calculadora del Arcano del Año ${TARGET_YEAR}`}
+    description="Calculadora gratuita del arcano personal del año a partir de tu día y mes de nacimiento."
+  />
+
+  <Breadcrumbs items={breadcrumbItems} />
+
+  <div class="mx-auto max-w-3xl px-4 sm:px-6">
+    <h1 class="font-heading text-3xl font-bold text-ink sm:text-5xl">Arcano del año {TARGET_YEAR}: calcula el tuyo</h1>
+    <p class="mt-4 text-lg text-ink-muted">
+      Cada año te acompaña un arcano mayor distinto. Elige tu día y mes de nacimiento y descubre qué
+      arcano rige tu {TARGET_YEAR}, qué oportunidades trae y qué conviene cuidar.
+    </p>
+  </div>
+
+  <div class="mx-auto mt-8 max-w-3xl px-4 sm:px-6">
+    <ArcanoCalculator client:visible mode="anio" defaultTargetYear={TARGET_YEAR} />
+  </div>
+
+  <section class="mx-auto max-w-3xl px-4 py-16 sm:px-6">
+    <h2 class="font-heading text-2xl font-bold text-ink sm:text-3xl">Cómo calcular tu arcano del año {TARGET_YEAR}</h2>
+    <div class="mt-4 flex flex-col gap-4 text-ink-muted">
+      <ol class="list-decimal space-y-2 pl-6">
+        <li>Suma tu día de nacimiento, tu mes de nacimiento y {TARGET_YEAR}.</li>
+        <li>Suma los dígitos del resultado.</li>
+        <li>Si el número sigue siendo mayor que 22, vuelve a sumar sus dígitos.</li>
+      </ol>
+      <p>
+        <strong class="text-ink">Ejemplo:</strong> 15 de julio → 15 + 7 + {TARGET_YEAR} = {15 + 7 + TARGET_YEAR}
+        → la suma de sus dígitos da el arcano del año. Para 2027, el resultado es 15, El Diablo.
+      </p>
+      <p>
+        El arcano del año cambia cada enero, mientras que tu
+        <a href="/arcano-de-nacimiento/" class="font-medium text-primary hover:underline">arcano de nacimiento</a>
+        te acompaña toda la vida. Para ver todas tus energías a la vez, calcula tu
+        <a href="/" class="font-medium text-primary hover:underline">Matriz del Destino</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-5xl px-4 pb-16 sm:px-6">
+    <h2 class="text-center font-heading text-2xl font-bold text-ink sm:text-3xl">
+      Qué significa cada arcano en {TARGET_YEAR}
+    </h2>
+    <ul class="mt-8 grid gap-4 sm:grid-cols-2">
+      {
+        arcanos.map((a) => (
+          <li class="rounded-xl border border-surface-alt bg-white p-4">
+            <h3 class="font-heading font-semibold text-ink">
+              <a href={arcanoUrl(a.n)} class="text-primary hover:underline">Arcano {a.n}: {a.name}</a>
+            </h3>
+            <p class="mt-1 text-sm text-ink-muted">{a.theme}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <FaqAccordion qa={yearArcanoFaq} />
+  <RelatedCalculators items={relatedCalculators} />
+
+  <section class="mx-auto max-w-3xl px-4 pb-16 sm:px-6">
+    <p class="rounded-xl bg-surface-alt px-5 py-4 text-sm text-ink-muted">
+      El arcano del año es una guía simbólica para reflexionar, no una predicción del futuro.
+    </p>
+  </section>
+</BaseLayout>

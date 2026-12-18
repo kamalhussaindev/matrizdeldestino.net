@@ -66,23 +66,19 @@ export function buildPurposes(raw: RawPoints): MatrixPurposes {
 }
 
 /**
- * UNVERIFIED (best-effort mapping): the reference package exposes no
- * "karmic tail" field. This is corroborated only loosely by a secondary
- * source (destinynums.com) describing it as [individual karma, inherited
- * karma, synthesis] = [D, M, reduce(D+M)]. D and M are verified raw points;
- * the synthesis value is our own derivation, not package-provided.
+ * Karmic tail = the three points on the lower vertical, read from the
+ * bottom: D, D1 (= D + D2) and D2 (= D + E). Cross-checked against
+ * soyhijadelaluna.com for 15/07/1990 (5-20-15).
  */
 export function buildKarmicTail(raw: RawPoints): Arcana[] {
-  return [raw.d, raw.m, toArcana(raw.d + raw.m)];
+  return [raw.d, raw.r, raw.j];
 }
 
 /**
- * UNVERIFIED (best-effort mapping): F and G are the two top corners of the
- * diagonal/ancestral square, each extended into a symmetric 3-point chain
- * (F→F2→F1, G→G2→G1). Assigning the F-chain to "masculine/paternal" and the
- * G-chain to "feminine/maternal" is a structural inference from symmetry,
- * not confirmed against a labeled source — swap if a verified source
- * disagrees.
+ * The ancestral lines below are the F-chain (top-left corner, part of the
+ * paternal diagonal F→I) and the G-chain (top-right corner, part of the
+ * maternal diagonal G→H). Values match the inner diagonals of the
+ * soyhijadelaluna.com chart for 15/07/1990.
  */
 export function buildMasculineLine(raw: RawPoints): Arcana[] {
   return [raw.f, raw.f2, raw.f1];
@@ -93,46 +89,36 @@ export function buildFeminineLine(raw: RawPoints): Arcana[] {
 }
 
 /**
- * UNVERIFIED (low confidence): a vendor snippet described the money-line
- * entry point as "comfort zone (E) + the lower-right corner of the
- * ancestral square," but gave no worked example tied to a real birth date
- * to confirm which raw point is that corner. `I` (built from C+D) is our
- * best geometric guess — flagged for correction if a verified source
- * surfaces.
+ * Money point ("$") = L + N, where N = C + E and L = (D + E) + N. This is
+ * the M raw point. Cross-checked against soyhijadelaluna.com for
+ * 15/07/1990 ($ = 19).
  */
 export function buildMoneyPoint(raw: RawPoints): Arcana {
-  return toArcana(raw.e + raw.i);
+  return raw.m;
 }
 
 /**
- * PLACEHOLDER — no formula for the 7 chakras was found in any source
- * consulted; the reference package doesn't expose them at all. This is
- * structurally complete (7 named chakras × physical/energy/emotion) so
- * Milestone 3 can render the UI shape, but the point assignments below are
- * NOT verified against any authoritative source and must be replaced
- * before this ships as real content.
+ * Health map (Natalia Ladini): each chakra takes a left-side point
+ * (physical), a top-side point (energy) and their sum (emotions).
+ * Cross-checked against the chakra table on soyhijadelaluna.com for
+ * 15/07/1990: Sahasrara 15/7/22, Ajna 22/6/10, Vishuddha 7/17/6,
+ * Anahata 17/9/8, Manipura 10/10/20, Svadhisthana 11/15/8, Muladhara 19/5/6.
  */
-const CHAKRA_NAMES = [
-  'Raíz',
-  'Sacro',
-  'Plexo solar',
-  'Corazón',
-  'Garganta',
-  'Tercer ojo',
-  'Corona',
-] as const;
-
 export function buildChakras(raw: RawPoints): ChakraPosition[] {
-  const sequence: Arcana[] = [
-    raw.a, raw.b, raw.c, raw.d, raw.e, raw.f, raw.g,
-    raw.h, raw.i, raw.j, raw.k, raw.l, raw.m, raw.n,
-    raw.o, raw.p, raw.q, raw.r, raw.s, raw.t, raw.u,
+  const pairs: Array<[string, Arcana, Arcana]> = [
+    ['Raíz', raw.c, raw.d],
+    ['Sacro', raw.n, raw.j],
+    ['Plexo solar', raw.e, raw.e],
+    ['Corazón', raw.w, raw.x],
+    ['Garganta', raw.s, raw.t],
+    ['Tercer ojo', raw.o, raw.p],
+    ['Corona', raw.a, raw.b],
   ];
 
-  return CHAKRA_NAMES.map((name, index) => ({
+  return pairs.map(([name, physical, energy]) => ({
     name,
-    physical: sequence[index * 3],
-    energy: sequence[index * 3 + 1],
-    emotion: sequence[index * 3 + 2],
+    physical,
+    energy,
+    emotion: toArcana(physical + energy),
   }));
 }

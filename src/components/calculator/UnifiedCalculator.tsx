@@ -138,8 +138,8 @@ function TrustBadges() {
   );
 }
 
-export default function UnifiedCalculator() {
-  const [activeTab, setActiveTab] = useState<Tab>('personal');
+export default function UnifiedCalculator({ initialTab = 'personal' }: { initialTab?: Tab } = {}) {
+  const [activeTab, setActiveTab] = useState<Tab>(initialTab);
 
   const [person, setPerson] = useState<PersonFormState>(emptyPerson());
   const [result, setResult] = useState<MatrixResult | null>(null);
@@ -154,8 +154,8 @@ export default function UnifiedCalculator() {
   const resultsRef = useRef<HTMLDivElement>(null);
   const compatResultsRef = useRef<HTMLDivElement>(null);
 
-  // /matriz-del-destino/compatibilidad/ redirects here with ?tab=compatibilidad,
-  // so honour that on mount. Read in an effect because this also renders on
+  // Old links may still carry ?tab=compatibilidad, so honour that on mount.
+  // Read in an effect because this also renders on
   // the server, where there is no location.
   useEffect(() => {
     if (typeof window === 'undefined') return;
