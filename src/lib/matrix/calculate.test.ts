@@ -163,3 +163,35 @@ describe('calculate — validation', () => {
     expect(result.positions.A).toBe(22);
   });
 });
+
+describe('secondary positions (cross-checked with soyhijadelaluna.com, 15/07/1990)', () => {
+  const r = calculate({ day: 15, month: 7, year: 1990 });
+  it('karmic tail, money point and purposes', () => {
+    expect(r.positions.karmicTail).toEqual([5, 20, 15]);
+    expect(r.positions.money).toBe(19);
+    expect(r.positions.purposes).toMatchObject({ sky: 12, earth: 7, personal: 19, male: 10, female: 10, social: 20, general: 12, planetary: 5 });
+  });
+  it('chakra health map', () => {
+    const byName = Object.fromEntries(r.positions.chakras.map((c) => [c.name, [c.physical, c.energy, c.emotion]]));
+    expect(byName).toEqual({
+      'Corona': [15, 7, 22],
+      'Tercer ojo': [22, 6, 10],
+      'Garganta': [7, 17, 6],
+      'Corazón': [17, 9, 8],
+      'Plexo solar': [10, 10, 20],
+      'Sacro': [11, 15, 8],
+      'Raíz': [19, 5, 6],
+    });
+  });
+});
+
+describe('secondary positions (cross-checked with soyhijadelaluna.com, 29/12/1985)', () => {
+  const r = calculate({ day: 29, month: 12, year: 1985 });
+  it('karmic tail, money point and chakras', () => {
+    expect(r.positions.karmicTail).toEqual([10, 4, 21]);
+    expect(r.positions.money).toBe(8);
+    expect(r.positions.chakras.map((c) => [c.physical, c.energy, c.emotion])).toEqual([
+      [5, 10, 15], [16, 21, 10], [11, 11, 22], [6, 16, 22], [22, 5, 9], [6, 17, 5], [11, 12, 5],
+    ]);
+  });
+});
