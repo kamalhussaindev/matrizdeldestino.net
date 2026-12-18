@@ -59,6 +59,12 @@
   h6 {
     font-family: var(--font-heading);
     color: var(--color-ink);
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  label {
+    overflow-wrap: anywhere;
   }
 
   :focus-visible {
