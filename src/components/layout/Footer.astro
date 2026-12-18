@@ -1,23 +1,28 @@
 ---
-// [MARCA] placeholder — replace "Arcania" with the final brand name.
-// Only indexed destinations are linked here. The 22 arcana and the full
-// guide list used to sit in this footer; both are noindexed, so linking
-// them sitewide spent crawl budget on pages we do not want ranking.
-const calculadora = [{ label: 'Calcular Matriz del Destino', href: '/' }];
+// Sitewide footer: links every hub so crawlers reach all indexable pages.
+const calculadora = [
+  { label: 'Calcular Matriz del Destino', href: '/' },
+  { label: 'Matriz del Destino infantil', href: '/matriz-del-destino/matriz-infantil/' },
+  { label: 'Los 22 arcanos', href: '/arcanos/' },
+];
 
 const guias = [
   { label: '¿Qué es la Matriz del Destino?', href: '/guias/que-es-la-matriz-del-destino/' },
   { label: 'Cómo calcular tu matriz', href: '/guias/como-calcular-la-matriz-del-destino/' },
+  { label: 'Cómo leer tu matriz', href: '/guias/como-leer-la-matriz-del-destino/' },
   { label: 'Cola kármica', href: '/guias/cola-karmica/' },
+  { label: 'Todas las guías', href: '/guias/' },
 ];
 
 const blog = [
   { label: 'Matriz del Destino 2026', href: '/blog/matriz-del-destino-2026/' },
   { label: 'Combinaciones de la cola kármica', href: '/blog/cola-karmica-combinaciones-numeros/' },
+  { label: 'Todos los artículos', href: '/blog/' },
 ];
 
 const empresa = [
   { label: 'Sobre nosotros', href: '/sobre-nosotros/' },
+  { label: 'Método', href: '/metodo/' },
   { label: 'Contacto', href: '/contacto/' },
   { label: 'Privacidad', href: '/privacidad/' },
   { label: 'Términos', href: '/terminos/' },
@@ -55,7 +60,7 @@ const year = new Date().getFullYear();
 
   <div class="border-t border-surface-alt px-4 py-6 sm:px-6">
     <p class="mx-auto max-w-5xl text-xs text-ink-muted">
-      © {year} Arcania. Herramienta de autoconocimiento; no sustituye asesoría profesional.
+      © {year} Matriz del Destino. Herramienta de autoconocimiento; no sustituye asesoría profesional.
     </p>
     <p class="mx-auto mt-2 max-w-5xl text-xs text-ink-muted">
       English: <a href="https://mymatrixofdestiny.com/" hreflang="en" lang="en" class="hover:text-primary">Matrix of Destiny Calculator</a>

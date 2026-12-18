@@ -3,12 +3,12 @@ slug: "arcano-17-la-estrella-matriz-del-destino"
 title: "Arcano 17 La Estrella: Esperanza y Renovación en Tu Matriz"
 metaDescription: "Un recorrido emocional por lo que significa sostener esperanza genuina con el Arcano 17 La Estrella: cómo se siente, cómo se cultiva y cómo distinguirla del optimismo ingenuo."
 publishDate: 2026-07-19
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["arcanos", "arcano 17", "la estrella", "matriz del destino"]
 heroImage: "/images/blog/arcano-17-la-estrella-matriz-del-destino.webp"
 ---
 
-Hay energías que se entienden mejor sintiéndolas que explicándolas, y el Arcano 17 es una de ellas. Podés leer su significado completo en [su página dedicada](/arcanos/17/), pero este artículo se queda en otro lugar: en cómo se siente por dentro sostener esperanza genuina, qué la distingue del optimismo ingenuo, y cómo cultivarla en los momentos en los que más cuesta hacerlo.
+Hay energías que se entienden mejor sintiéndolas que explicándolas, y el Arcano 17 es una de ellas. Podés leer su significado completo en [su página dedicada](/arcanos/arcano-17-la-estrella/), pero este artículo se queda en otro lugar: en cómo se siente por dentro sostener esperanza genuina, qué la distingue del optimismo ingenuo, y cómo cultivarla en los momentos en los que más cuesta hacerlo.
 
 ## La esperanza que no niega lo difícil
 
@@ -34,6 +34,6 @@ La diferencia clave está en la acción. El optimismo ingenuo espera que las cos
 
 **Ofrecer esa calma a otros sin vaciarte.** Esta energía suele inspirar naturalmente a quienes te rodean, pero conviene notar cuándo estás dando más de lo que tenés disponible. Sostener a otros con esperanza genuina requiere primero sostenerte a vos.
 
-Para profundizar en el significado completo del Arcano 17 —en el amor, el trabajo y cada posición de tu matriz— visita la [ficha completa del Arcano 17](/arcanos/17/).
+Para profundizar en el significado completo del Arcano 17 —en el amor, el trabajo y cada posición de tu matriz— visita la [ficha completa del Arcano 17](/arcanos/arcano-17-la-estrella/).
 
 Si querés ver en qué posición aparece el Arcano 17 en tu propio resultado, podés [calcular tu Matriz del Destino](/) gratis en minutos.

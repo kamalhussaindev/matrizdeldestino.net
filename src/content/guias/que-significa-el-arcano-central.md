@@ -4,7 +4,7 @@ title: "Qué Significa el Arcano Central en la Matriz del Destino"
 metaDescription: "El arcano central o Punto E es la energía más importante de tu matriz. Descubre qué significa, cómo se calcula y cómo influye en tu propósito de vida."
 keywords: ["arcano central matriz del destino", "qué significa el arcano central"]
 relatedGuias: ["punto-e-zona-de-confort", "que-es-la-matriz-del-destino", "cola-karmica"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-21
 heroImage: "/images/guias/guia-que-es-la-matriz-del-destino.webp"
 ---

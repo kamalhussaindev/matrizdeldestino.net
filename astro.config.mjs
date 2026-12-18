@@ -5,19 +5,8 @@ import preact from '@astrojs/preact';
 import sitemap from '@astrojs/sitemap';
 import mdx from '@astrojs/mdx';
 
-// Only these 6 pages are indexable. Every other route carries
-// <meta name="robots" content="noindex, follow"> and is filtered out of the
-// sitemap here, so the two signals stay in sync. The two former calculator
-// URLs are absent deliberately: they 301 to / (see public/_redirects), and a
-// sitemap should only list pages that answer with 200.
-const INDEXABLE_URLS = [
-  'https://matrizdeldestino.net/',
-  'https://matrizdeldestino.net/guias/que-es-la-matriz-del-destino/',
-  'https://matrizdeldestino.net/guias/como-calcular-la-matriz-del-destino/',
-  'https://matrizdeldestino.net/guias/cola-karmica/',
-  'https://matrizdeldestino.net/blog/matriz-del-destino-2026/',
-  'https://matrizdeldestino.net/blog/cola-karmica-combinaciones-numeros/',
-];
+// Every built page is indexable except the 404 page. The two former calculator
+// URLs 301 to / (see public/_redirects), so they never appear here.
 
 // https://astro.build/config
 export default defineConfig({
@@ -32,7 +21,7 @@ export default defineConfig({
   integrations: [
     preact(),
     sitemap({
-      filter: (page) => INDEXABLE_URLS.includes(page),
+      filter: (page) => !page.includes('/404'),
     }),
     mdx(),
   ],

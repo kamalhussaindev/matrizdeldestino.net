@@ -4,7 +4,7 @@ title: "Punto E y Zona de Confort en la Matriz del Destino"
 metaDescription: "Qué es el Punto E en la Matriz del Destino, por qué se llama zona de confort y en qué se diferencia de tu propósito de vida."
 keywords: ["punto e matriz del destino", "zona de confort matriz del destino", "punto e significado"]
 relatedGuias: ["como-leer-la-matriz-del-destino", "que-es-la-matriz-del-destino"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-10
 ---
 
@@ -28,4 +28,4 @@ Es común confundir el Punto E con el propósito de vida, pero describen cosas d
 
 ## Ejemplos por arcano
 
-Algunos ejemplos concretos: quien tiene el [Arcano 8 (La Fuerza)](/arcanos/8/) en su Punto E suele sentirse más estable sosteniendo situaciones difíciles con calma que evitando el conflicto por completo. Quien tiene el [Arcano 17 (La Estrella)](/arcanos/17/) necesita tener algo que lo inspire, un horizonte hacia el cual mirar, para sentirse en paz. Quien tiene el [Arcano 22 (El Loco)](/arcanos/22/) encuentra su estabilidad, paradójicamente, en la libertad y la variedad, no en la rutina fija. Si quieres ver el significado completo de tu propio Punto E, calcula tu matriz gratis en nuestra [calculadora de la Matriz del Destino](/) y consulta la interpretación detallada de tu arcano central.
+Algunos ejemplos concretos: quien tiene el [Arcano 11 (La Fuerza)](/arcanos/arcano-11-la-fuerza/) en su Punto E suele sentirse más estable sosteniendo situaciones difíciles con calma que evitando el conflicto por completo. Quien tiene el [Arcano 17 (La Estrella)](/arcanos/arcano-17-la-estrella/) necesita tener algo que lo inspire, un horizonte hacia el cual mirar, para sentirse en paz. Quien tiene el [Arcano 22 (El Loco)](/arcanos/arcano-22-el-loco/) encuentra su estabilidad, paradójicamente, en la libertad y la variedad, no en la rutina fija. Si quieres ver el significado completo de tu propio Punto E, calcula tu matriz gratis en nuestra [calculadora de la Matriz del Destino](/) y consulta la interpretación detallada de tu arcano central.

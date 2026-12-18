@@ -4,7 +4,7 @@ title: "Cómo Calcular la Matriz del Destino Paso a Paso"
 metaDescription: "Aprende a calcular tu Matriz del Destino paso a paso con ejemplos. Explicación completa del método de cálculo con tu fecha de nacimiento."
 keywords: ["cómo calcular la matriz del destino", "calcular matriz del destino paso a paso", "método matriz del destino", "punto e"]
 relatedGuias: ["que-es-la-matriz-del-destino", "cola-karmica"]
-author: "Equipo de Arcania"
+author: "Kamal Hussain"
 heroImage: "/images/guias/guia-como-calcular-la-matriz-del-destino.webp"
 faqs:
   - question: "¿Necesito una calculadora para hacerlo o puedo hacerlo a mano?"

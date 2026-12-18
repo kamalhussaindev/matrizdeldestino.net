@@ -4,7 +4,7 @@ title: "Los Chakras en la Matriz del Destino: Significado y Posiciones"
 metaDescription: "Descubre cómo se relacionan los 7 chakras con la Matriz del Destino, qué arcano corresponde a cada chakra y qué revela sobre tu energía física y emocional."
 keywords: ["chakras matriz del destino", "chakras numerología", "7 chakras matriz del destino"]
 relatedGuias: ["que-es-la-matriz-del-destino", "linea-de-bienestar", "punto-e-zona-de-confort"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-21
 heroImage: "/images/arcanos/arcano-14-la-templanza-matriz-del-destino.webp"
 ---

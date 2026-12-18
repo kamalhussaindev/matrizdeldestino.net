@@ -3,7 +3,7 @@ slug: "cola-karmica-que-es-como-trabajarla"
 title: "Cola Kármica: Qué Es y Cómo Transformarla"
 metaDescription: "Aprende qué es la cola kármica en la Matriz del Destino, cómo se calcula, qué patrones revela y cómo transformar esa energía conscientemente."
 publishDate: 2026-07-16
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["cola kármica", "karma", "patrones", "matriz del destino"]
 heroImage: "/images/blog/cola-karmica-matriz-del-destino.webp"
 faqs:

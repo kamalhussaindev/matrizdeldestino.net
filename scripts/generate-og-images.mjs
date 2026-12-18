@@ -18,10 +18,10 @@ const ARCANOS = [
   [5, 'el-hierofante', 'El Hierofante'],
   [6, 'los-enamorados', 'Los Enamorados'],
   [7, 'el-carro', 'El Carro'],
-  [8, 'la-fuerza', 'La Fuerza'],
+  [8, 'la-justicia', 'La Justicia'],
   [9, 'el-ermitano', 'El Ermitaño'],
   [10, 'la-rueda-de-la-fortuna', 'La Rueda de la Fortuna'],
-  [11, 'la-justicia', 'La Justicia'],
+  [11, 'la-fuerza', 'La Fuerza'],
   [12, 'el-colgado', 'El Colgado'],
   [13, 'la-muerte', 'La Muerte'],
   [14, 'la-templanza', 'La Templanza'],
@@ -87,7 +87,7 @@ function buildHTML(numero, nombre) {
   <div class="badge">Arcano ${numero} · Matriz del Destino</div>
   <div class="numero">${numero}</div>
   <div class="nombre">${nombre}</div>
-  <div class="brand">Arcania</div>
+  <div class="brand">Matriz del Destino</div>
 </body>
 </html>`;
 }

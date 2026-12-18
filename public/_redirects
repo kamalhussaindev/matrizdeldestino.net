@@ -2,3 +2,28 @@
 # former calculator URLs fold into it — one strong page instead of two.
 /matriz-del-destino/               /                        301
 /matriz-del-destino/compatibilidad/ /?tab=compatibilidad    301
+
+# Arcano pages moved to keyword URLs (8 = La Justicia, 11 = La Fuerza in the Matriz system).
+/arcanos/1/ /arcanos/arcano-1-el-mago/ 301
+/arcanos/2/ /arcanos/arcano-2-la-sacerdotisa/ 301
+/arcanos/3/ /arcanos/arcano-3-la-emperatriz/ 301
+/arcanos/4/ /arcanos/arcano-4-el-emperador/ 301
+/arcanos/5/ /arcanos/arcano-5-el-hierofante/ 301
+/arcanos/6/ /arcanos/arcano-6-los-enamorados/ 301
+/arcanos/7/ /arcanos/arcano-7-el-carro/ 301
+/arcanos/8/ /arcanos/arcano-8-la-justicia/ 301
+/arcanos/9/ /arcanos/arcano-9-el-ermitano/ 301
+/arcanos/10/ /arcanos/arcano-10-la-rueda-de-la-fortuna/ 301
+/arcanos/11/ /arcanos/arcano-11-la-fuerza/ 301
+/arcanos/12/ /arcanos/arcano-12-el-colgado/ 301
+/arcanos/13/ /arcanos/arcano-13-la-muerte/ 301
+/arcanos/14/ /arcanos/arcano-14-la-templanza/ 301
+/arcanos/15/ /arcanos/arcano-15-el-diablo/ 301
+/arcanos/16/ /arcanos/arcano-16-la-torre/ 301
+/arcanos/17/ /arcanos/arcano-17-la-estrella/ 301
+/arcanos/18/ /arcanos/arcano-18-la-luna/ 301
+/arcanos/19/ /arcanos/arcano-19-el-sol/ 301
+/arcanos/20/ /arcanos/arcano-20-el-juicio/ 301
+/arcanos/21/ /arcanos/arcano-21-el-mundo/ 301
+/arcanos/22/ /arcanos/arcano-22-el-loco/ 301
+/blog/arcano-8-la-fuerza-matriz-del-destino/ /blog/arcano-11-la-fuerza-matriz-del-destino/ 301

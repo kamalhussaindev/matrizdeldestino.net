@@ -4,7 +4,7 @@ title: "Ejemplo Completo de la Matriz del Destino: Cálculo Paso a Paso"
 metaDescription: "Calcula la Matriz del Destino paso a paso con un ejemplo real: fecha 15/05/1990, todos los puntos calculados y cada resultado interpretado."
 keywords: ["cómo calcular la matriz del destino paso a paso", "ejemplo matriz del destino", "matriz del destino calculada"]
 relatedGuias: ["como-calcular-la-matriz-del-destino", "como-leer-la-matriz-del-destino", "punto-e-zona-de-confort"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 heroImage: "/images/guias/ejemplo-completo-matriz-del-destino.webp"
 ---
 
@@ -20,7 +20,7 @@ El Punto A representa tu personalidad, la forma en la que te presentas al mundo,
 
 **A = 15**
 
-El Arcano 15 corresponde a [El Diablo](/arcanos/15/) en la numeración de este sistema —una energía vinculada a los apegos, los patrones inconscientes y la capacidad de transformar ataduras en libertad una vez que se vuelven conscientes.
+El Arcano 15 corresponde a [El Diablo](/arcanos/arcano-15-el-diablo/) en la numeración de este sistema —una energía vinculada a los apegos, los patrones inconscientes y la capacidad de transformar ataduras en libertad una vez que se vuelven conscientes.
 
 ## Paso 2 — Calcular el Punto B (mes)
 
@@ -28,7 +28,7 @@ El Punto B representa tus talentos naturales, y se toma directamente del mes de 
 
 **B = 5**
 
-El Arcano 5 corresponde a [El Hierofante](/arcanos/5/) —una energía asociada a la enseñanza, la tradición y la transmisión de conocimiento a otros.
+El Arcano 5 corresponde a [El Hierofante](/arcanos/arcano-5-el-hierofante/) —una energía asociada a la enseñanza, la tradición y la transmisión de conocimiento a otros.
 
 ## Paso 3 — Calcular el Punto C (año)
 
@@ -40,7 +40,7 @@ Como 19 ya está dentro del rango de 1 a 22, ese es el resultado final: no hace 
 
 **C = 19**
 
-El Arcano 19 corresponde a [El Sol](/arcanos/19/) —vitalidad, claridad y una energía generacional asociada a la confianza y la expansión.
+El Arcano 19 corresponde a [El Sol](/arcanos/arcano-19-el-sol/) —vitalidad, claridad y una energía generacional asociada a la confianza y la expansión.
 
 ## Paso 4 — Calcular el Punto D (misión)
 
@@ -52,7 +52,7 @@ Como 39 supera 22, se vuelve a sumar sus dígitos: 3 + 9 = 12. Como 12 ya está 
 
 **D = 12**
 
-El Arcano 12 corresponde a [El Colgado](/arcanos/12/) —una energía vinculada a mirar la vida desde una perspectiva distinta, incluso cuando eso implica pausar o soltar el control habitual.
+El Arcano 12 corresponde a [El Colgado](/arcanos/arcano-12-el-colgado/) —una energía vinculada a mirar la vida desde una perspectiva distinta, incluso cuando eso implica pausar o soltar el control habitual.
 
 ## Paso 5 — Calcular el Punto E (zona de confort / centro)
 
@@ -64,7 +64,7 @@ Como 51 supera 22, se suman sus dígitos: 5 + 1 = 6. Como 6 ya está dentro del 
 
 **E = 6**
 
-El Arcano 6 corresponde a [Los Enamorados](/arcanos/6/) —una energía centrada en la elección consciente, los vínculos y el equilibrio entre el corazón y la razón. En esta matriz, el 6 es también el **arcano central**: el que resume, en una sola imagen, el resultado de combinar todos los puntos anteriores.
+El Arcano 6 corresponde a [Los Enamorados](/arcanos/arcano-6-los-enamorados/) —una energía centrada en la elección consciente, los vínculos y el equilibrio entre el corazón y la razón. En esta matriz, el 6 es también el **arcano central**: el que resume, en una sola imagen, el resultado de combinar todos los puntos anteriores.
 
 ## El octagrama completo de esta fecha
 

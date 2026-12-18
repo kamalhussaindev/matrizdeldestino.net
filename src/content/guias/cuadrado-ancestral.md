@@ -4,7 +4,7 @@ title: "Cuadrado Ancestral en la Matriz del Destino"
 metaDescription: "Qué es el cuadrado ancestral en la Matriz del Destino, cómo se construye y qué revela sobre los patrones familiares heredados."
 keywords: ["cuadrado ancestral matriz del destino", "cuadrado ancestral significado", "patrones familiares matriz del destino"]
 relatedGuias: ["cola-karmica", "como-calcular-la-matriz-del-destino"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-10
 ---
 

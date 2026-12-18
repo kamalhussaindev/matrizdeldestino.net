@@ -3,7 +3,7 @@ slug: "arcano-2-la-sacerdotisa-matriz-del-destino"
 title: "Arcano 2 La Sacerdotisa en la Matriz del Destino: Significado"
 metaDescription: "Descubre el significado del Arcano 2 La Sacerdotisa en la Matriz del Destino: intuición, sabiduría oculta, energía en el amor, el trabajo y cada posición."
 publishDate: 2026-07-17
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["arcanos", "arcano 2", "la sacerdotisa", "matriz del destino"]
 heroImage: "/images/blog/arcano-2-la-sacerdotisa-matriz-del-destino.webp"
 ---
@@ -46,6 +46,6 @@ En la [línea del dinero](/guias/linea-del-dinero/), esta energía suele traduci
 
 ## Arcanos relacionados con La Sacerdotisa
 
-El Arcano 2 se relaciona especialmente con [el Arcano 9](/arcanos/9/) —la introspección solitaria del Ermitaño—, [el Arcano 17](/arcanos/17/) —la esperanza serena que también trabaja desde el silencio— y [el Arcano 18](/arcanos/18/) —el mundo de lo intuitivo y lo no dicho—. Leer estos arcanos en conjunto ayuda a comprender mejor el papel del 2 dentro de tu matriz completa.
+El Arcano 2 se relaciona especialmente con [el Arcano 9](/arcanos/arcano-9-el-ermitano/) —la introspección solitaria del Ermitaño—, [el Arcano 17](/arcanos/arcano-17-la-estrella/) —la esperanza serena que también trabaja desde el silencio— y [el Arcano 18](/arcanos/arcano-18-la-luna/) —el mundo de lo intuitivo y lo no dicho—. Leer estos arcanos en conjunto ayuda a comprender mejor el papel del 2 dentro de tu matriz completa.
 
-Si quieres ver en qué posición exacta aparece el Arcano 2 en tu caso, puedes [calcular tu Matriz del Destino](/) gratis en minutos, o revisar la ficha completa del [Arcano 2](/arcanos/2/) para profundizar en cada matiz de su significado.
+Si quieres ver en qué posición exacta aparece el Arcano 2 en tu caso, puedes [calcular tu Matriz del Destino](/) gratis en minutos, o revisar la ficha completa del [Arcano 2](/arcanos/arcano-2-la-sacerdotisa/) para profundizar en cada matiz de su significado.

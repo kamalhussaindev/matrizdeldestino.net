@@ -1,14 +1,14 @@
 ---
-slug: "arcano-8-la-fuerza-matriz-del-destino"
-title: "Arcano 8 La Fuerza: Cómo Desarrollar Tu Poder Interior"
-metaDescription: "Más allá del significado del Arcano 8, esta guía práctica te ayuda a reconocer y entrenar tu propio dominio interior día a día, sin caer en la represión emocional."
+slug: "arcano-11-la-fuerza-matriz-del-destino"
+title: "Arcano 11 La Fuerza: Cómo Desarrollar Tu Poder Interior"
+metaDescription: "Más allá del significado del Arcano 11, esta guía práctica te ayuda a reconocer y entrenar tu propio dominio interior día a día, sin caer en la represión emocional."
 publishDate: 2026-07-20
-author: "Equipo Arcania"
-tags: ["arcanos", "arcano 8", "la fuerza", "matriz del destino"]
-heroImage: "/images/blog/arcano-8-la-fuerza-matriz-del-destino.webp"
+author: "Kamal Hussain"
+tags: ["arcanos", "arcano 11", "la fuerza", "matriz del destino"]
+heroImage: "/images/blog/arcano-11-la-fuerza-matriz-del-destino.webp"
 ---
 
-Saber que el Arcano 8 representa "dominio propio" es el punto de partida, no el destino. La pregunta que realmente importa es otra: ¿cómo se entrena ese dominio en la práctica, sin caer en la represión emocional que suele confundirse con fortaleza? Este artículo se enfoca en eso —el entrenamiento diario de tu poder interior— y no repite el significado completo del arcano, que podés consultar en [su página dedicada](/arcanos/8/).
+Saber que el Arcano 11 representa "dominio propio" es el punto de partida, no el destino. La pregunta que realmente importa es otra: ¿cómo se entrena ese dominio en la práctica, sin caer en la represión emocional que suele confundirse con fortaleza? Este artículo se enfoca en eso —el entrenamiento diario de tu poder interior— y no repite el significado completo del arcano, que puedes consultar en [su página dedicada](/arcanos/arcano-11-la-fuerza/).
 
 ## Poder interior no es lo mismo que control rígido
 
@@ -37,6 +37,6 @@ Si en cambio sostenés todo apretando los dientes, evitando mostrar cualquier gr
 
 La señal más clara de que esta energía se desbordó hacia la represión es el agotamiento silencioso: te sentís exhausta o exhausto sin poder señalar una causa puntual, porque la carga se acumuló durante mucho tiempo sin que la hicieras visible a nadie. Si notás este patrón, el trabajo no es "ser más fuerte todavía", sino exactamente lo contrario: practicar mostrar la carga antes de que se vuelva insostenible.
 
-Para conocer el significado completo del Arcano 8 en cada posición de tu matriz —en el amor, el trabajo, la cola kármica y más— visita la [ficha completa del Arcano 8](/arcanos/8/).
+Para conocer el significado completo del Arcano 11 en cada posición de tu matriz —en el amor, el trabajo, la cola kármica y más— visita la [ficha completa del Arcano 11](/arcanos/arcano-11-la-fuerza/).
 
-Si querés ver en qué posición aparece el Arcano 8 en tu propio resultado, podés [calcular tu Matriz del Destino](/) gratis en minutos.
+Si quieres ver en qué posición aparece el Arcano 11 en tu propio resultado, podés [calcular tu Matriz del Destino](/) gratis en minutos.

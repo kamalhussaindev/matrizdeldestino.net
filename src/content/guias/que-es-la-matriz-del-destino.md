@@ -4,7 +4,7 @@ title: "¿Qué es la Matriz del Destino? Guía Completa 2026"
 metaDescription: "Guía completa sobre la Matriz del Destino: qué es, cómo funciona, quién la creó y qué revela sobre tu vida. Aprende todo sobre el sistema de Natalia Ladini."
 keywords: ["qué es la matriz del destino", "matriz del destino", "natalia ladini", "octagrama", "mapa del alma"]
 relatedGuias: ["como-calcular-la-matriz-del-destino", "cola-karmica"]
-author: "Equipo de Arcania"
+author: "Kamal Hussain"
 heroImage: "/images/guias/guia-que-es-la-matriz-del-destino.webp"
 faqs:
   - question: "¿La Matriz del Destino tiene base científica?"

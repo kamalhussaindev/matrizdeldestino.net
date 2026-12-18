@@ -3,7 +3,7 @@ slug: "arcano-13-la-muerte-matriz-del-destino"
 title: "Arcano 13 La Muerte en la Matriz del Destino: Transformación"
 metaDescription: "Descubre el significado del Arcano 13 La Muerte en tu Matriz del Destino: no es el fin, sino la transformación más profunda. Energía en el amor, trabajo y cola kármica."
 publishDate: 2026-07-21
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["arcanos", "arcano 13", "la muerte", "matriz del destino"]
 heroImage: "/images/arcanos/arcano-13-la-muerte-transformacion-matriz-del-destino.webp"
 faqs:
@@ -15,7 +15,7 @@ faqs:
     answer: "Comparte el simbolismo, pero no se saca al azar: se calcula matemáticamente a partir de tu fecha de nacimiento y aparece en una posición específica de tu octagrama, con un significado propio según dónde se ubique."
 ---
 
-Decir que el Arcano 13 "no es tan malo como suena" es el punto de partida, pero no alcanza. Lo que realmente importa es reconocer cuándo esta energía está pidiendo un cierre en tu vida real —y qué hacer con eso—, no solo memorizar que "representa transformación". Este artículo no repite el significado completo del arcano, que puedes consultar en [su página dedicada](/arcanos/13/), sino que se enfoca en cómo se vive en la práctica.
+Decir que el Arcano 13 "no es tan malo como suena" es el punto de partida, pero no alcanza. Lo que realmente importa es reconocer cuándo esta energía está pidiendo un cierre en tu vida real —y qué hacer con eso—, no solo memorizar que "representa transformación". Este artículo no repite el significado completo del arcano, que puedes consultar en [su página dedicada](/arcanos/arcano-13-la-muerte/), sino que se enfoca en cómo se vive en la práctica.
 
 ## Transformación, no final literal
 
@@ -45,6 +45,6 @@ En los vínculos, este arcano suele señalar relaciones que terminan de forma ta
 
 El desborde del Arcano 13 no siempre se ve como un cierre dramático: muchas veces es al revés, una negación silenciosa que prolonga situaciones ya agotadas mucho más de lo necesario, generando un desgaste constante en lugar de un dolor puntual y liberador. Si notas que varias áreas de tu vida están "muertas" pero seguís sosteniéndolas por costumbre, probablemente sea momento de dejar que el cierre ocurra.
 
-Para el significado completo del Arcano 13 en cada posición de tu matriz —en el amor, el trabajo, la cola kármica y más— visita [nuestra página dedicada](/arcanos/13/).
+Para el significado completo del Arcano 13 en cada posición de tu matriz —en el amor, el trabajo, la cola kármica y más— visita [nuestra página dedicada](/arcanos/arcano-13-la-muerte/).
 
 Si todavía no calculaste tu matriz y quieres ver en qué posición aparece el Arcano 13 en tu caso, puedes [calcular tu Matriz del Destino](/) gratis en menos de un minuto.

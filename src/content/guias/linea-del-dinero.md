@@ -4,7 +4,7 @@ title: "Línea del Dinero en la Matriz del Destino"
 metaDescription: "Descubre qué es la línea del dinero en tu Matriz del Destino, cómo se calcula y qué arcano determina tu relación con la prosperidad."
 keywords: ["línea del dinero matriz del destino", "línea del dinero significado", "prosperidad matriz del destino"]
 relatedGuias: ["cola-karmica", "como-calcular-la-matriz-del-destino"]
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 datePublished: 2026-07-10
 ---
 
@@ -20,7 +20,7 @@ La línea del dinero se deriva matemáticamente combinando tu Punto E (tu zona d
 
 ## Qué significa según tu arcano
 
-Cada uno de los [22 arcanos mayores](/arcanos/) describe una relación distinta con la prosperidad. Algunos ejemplos: si tu línea del dinero cae en el [Arcano 1 (El Mago)](/arcanos/1/), tus ingresos probablemente dependan de tu capacidad de generar ideas y comunicar, más que de la constancia en un solo camino. Si cae en el [Arcano 4 (El Emperador)](/arcanos/4/), tu prosperidad se construye con estructura, disciplina y proyectos de largo aliento. Si cae en el [Arcano 10 (La Rueda de la Fortuna)](/arcanos/10/), es probable que tu relación con el dinero atraviese ciclos marcados —altibajos, giros inesperados— más que una línea recta y predecible. No hay un arcano "mejor" que otro en esta posición: cada uno describe una forma legítima, aunque distinta, de relacionarte con la abundancia. Puedes consultar el significado completo de tu arcano específico en su página dedicada dentro de nuestro catálogo de arcanos.
+Cada uno de los [22 arcanos mayores](/arcanos/) describe una relación distinta con la prosperidad. Algunos ejemplos: si tu línea del dinero cae en el [Arcano 1 (El Mago)](/arcanos/arcano-1-el-mago/), tus ingresos probablemente dependan de tu capacidad de generar ideas y comunicar, más que de la constancia en un solo camino. Si cae en el [Arcano 4 (El Emperador)](/arcanos/arcano-4-el-emperador/), tu prosperidad se construye con estructura, disciplina y proyectos de largo aliento. Si cae en el [Arcano 10 (La Rueda de la Fortuna)](/arcanos/arcano-10-la-rueda-de-la-fortuna/), es probable que tu relación con el dinero atraviese ciclos marcados —altibajos, giros inesperados— más que una línea recta y predecible. No hay un arcano "mejor" que otro en esta posición: cada uno describe una forma legítima, aunque distinta, de relacionarte con la abundancia. Puedes consultar el significado completo de tu arcano específico en su página dedicada dentro de nuestro catálogo de arcanos.
 
 ## Bloqueos frecuentes y cómo trabajarlos
 

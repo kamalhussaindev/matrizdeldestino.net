@@ -3,7 +3,7 @@ slug: "matriz-del-destino-2026"
 title: "Matriz del Destino 2026 — Tu Pronóstico Energético del Año"
 metaDescription: "Descubre qué revela la Matriz del Destino para 2026. Año universal 1 (nuevos comienzos): cómo afecta tu energía personal según tu fecha de nacimiento."
 publishDate: 2026-01-15
-author: "Equipo de Arcania"
+author: "Kamal Hussain"
 tags: ["2026", "año personal", "pronóstico"]
 featured: true
 heroImage: "/images/arcanos/arcano-19-el-sol-matriz-del-destino.webp"

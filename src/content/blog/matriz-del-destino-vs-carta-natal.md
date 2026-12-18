@@ -3,7 +3,7 @@ slug: "matriz-del-destino-vs-carta-natal"
 title: "Matriz del Destino vs Carta Natal: Diferencias y Cuál Elegir"
 metaDescription: "Comparamos la Matriz del Destino y la carta astral: qué mide cada sistema, qué necesitas para calcularlas y cuál conviene según lo que buscas."
 publishDate: 2026-07-21
-author: "Equipo Arcania"
+author: "Kamal Hussain"
 tags: ["matriz del destino", "carta natal", "astrología", "numerología"]
 heroImage: "/images/blog/matriz-del-destino-vs-carta-natal.webp"
 ---
