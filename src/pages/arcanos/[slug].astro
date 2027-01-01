@@ -10,6 +10,7 @@ import SchemaFAQ from '../../components/seo/SchemaFAQ.astro';
 import ArcanaCard from '../../components/content/ArcanaCard.astro';
 import TableOfContents from '../../components/content/TableOfContents.astro';
 import { getArcana } from '../../lib/matrix/interpretations';
+import { FREQUENCY_FROM_YEAR, FREQUENCY_TO_YEAR, getFrequencies, type FrequencyPosition } from '../../lib/matrix/frequencies';
 
 export async function getStaticPaths() {
   const arcanos = await getCollection('arcanos');
@@ -26,7 +27,7 @@ interface Props {
 const CONTENT_UPDATED = new Date('2026-07-10');
 
 const POSITION_SECTIONS = [
-  { key: 'puntoE', heading: (n: number) => `Arcano ${n} en el Punto E (zona de confort)`, slug: 'punto-e-zona-de-confort' },
+  { key: 'puntoE', heading: (n: number) => `Arcano ${n} como arcano central (en el centro o Punto E)`, slug: 'arcano-central' },
   { key: 'colaKarmica', heading: (n: number) => `Arcano ${n} en la Cola kármica`, slug: 'cola-karmica' },
   { key: 'lineaDinero', heading: (n: number) => `Arcano ${n} en la Línea del dinero`, slug: 'linea-del-dinero' },
   { key: 'lineaMasculina', heading: (n: number) => `Arcano ${n} en la Línea masculina`, slug: 'linea-masculina' },
@@ -43,8 +44,10 @@ const tocHeadings = [
   ...(faqs.length > 0 ? [{ depth: 2, slug: 'preguntas-frecuentes', text: 'Preguntas frecuentes' }] : []),
 ];
 
-const fullTitle = `Arcano ${numero} ${nombre}: Significado Completo | Matriz del Destino`;
-const title = entry.data.title ?? (fullTitle.length > 65 ? `Arcano ${numero} ${nombre}: Significado | Matriz del Destino` : fullTitle);
+// Lead with the query people use for this method: "arcano N matriz del destino".
+const baseTitle = `Arcano ${numero} en la Matriz del Destino`;
+const fullTitle = `${baseTitle}: Significado de ${nombre}`;
+const title = entry.data.title ?? (fullTitle.length > 65 ? `${baseTitle}: ${nombre}` : fullTitle);
 const description =
   metaDescription ??
   `Descubre gratis el Arcano ${numero} ${nombre} en la Matriz del Destino: en el amor, el trabajo, zona de confort, cola kármica y línea del dinero.`;
@@ -64,6 +67,28 @@ const breadcrumbItems = [
 ];
 
 const arcanaPositions = getArcana(numero).positions;
+
+// Only describe positions this arcano can really occupy.
+const FREQUENCY_LABELS: { key: FrequencyPosition; label: string }[] = [
+  { key: 'A', label: 'Punto A (personalidad, día)' },
+  { key: 'B', label: 'Punto B (talentos, mes)' },
+  { key: 'C', label: 'Punto C (energía generacional, año)' },
+  { key: 'D', label: 'Punto D (misión)' },
+  { key: 'puntoE', label: 'Arcano central (Punto E)' },
+  { key: 'colaKarmica', label: 'Cola kármica' },
+  { key: 'lineaDinero', label: 'Línea del dinero' },
+  { key: 'lineaMasculina', label: 'Línea masculina' },
+  { key: 'lineaFemenina', label: 'Línea femenina' },
+];
+const { totalDates, counts } = getFrequencies();
+const possibleSections = POSITION_SECTIONS.filter((section) => counts[section.key][numero] > 0);
+const canBeCentral = counts.puntoE[numero] > 0;
+const numberFormat = new Intl.NumberFormat('es-MX');
+const percent = (n: number) => {
+  if (n === 0) return 'Nunca';
+  const value = (n / totalDates) * 100;
+  return value < 0.1 ? 'Menos del 0.1 %' : `${value.toFixed(1)} %`;
+};
 const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
 ---
 
@@ -131,12 +156,12 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
         En cada posición de la matriz
       </h2>
       <p class="mt-3 text-ink-muted">
-        La ubicación de este arcano cambia mucho su lectura. Así se interpreta en cada una de las posiciones
-        principales de tu octagrama:
+        La ubicación de este arcano cambia mucho su lectura. Así se interpreta en las posiciones principales
+        del octagrama donde puede aparecer:
       </p>
       <div class="mt-6 flex flex-col gap-6">
         {
-          POSITION_SECTIONS.map((section) => (
+          possibleSections.map((section) => (
             <div>
               <h3 id={section.slug} class="font-heading text-lg font-semibold text-ink">
                 {section.heading(numero)}
@@ -145,7 +170,48 @@ const ogImage = `/og/arcanos/arcano-${numero}-${entry.slug}.png`;
             </div>
           ))
         }
+        {
+          !canBeCentral && (
+            <div>
+              <h3 id="arcano-central" class="font-heading text-lg font-semibold text-ink">
+                ¿Puede el Arcano {numero} ser tu arcano central?
+              </h3>
+              <p class="mt-2 text-ink-muted">
+                No. Calculamos la matriz de todas las fechas de nacimiento entre {FREQUENCY_FROM_YEAR} y {FREQUENCY_TO_YEAR},
+                y el {numero} nunca queda en el centro (Punto E). Si tienes este arcano, búscalo en otra posición de tu
+                octagrama. Aquí explicamos
+                <a href="/guias/que-significa-el-arcano-central/" class="font-medium text-primary hover:underline">qué es el arcano central</a>.
+              </p>
+            </div>
+          )
+        }
       </div>
+
+      <h3 id="frecuencia" class="mt-10 font-heading text-lg font-semibold text-ink">
+        ¿Con qué frecuencia aparece el Arcano {numero}?
+      </h3>
+      <p class="mt-2 text-ink-muted">
+        Porcentaje de fechas de nacimiento que tienen el {numero} en cada posición, según nuestro cálculo sobre
+        las {numberFormat.format(totalDates)} fechas entre {FREQUENCY_FROM_YEAR} y {FREQUENCY_TO_YEAR}:
+      </p>
+      <table class="mt-4 w-full text-left text-sm text-ink-muted">
+        <thead>
+          <tr class="border-b border-surface-alt text-ink">
+            <th scope="col" class="py-2 pr-4 font-semibold">Posición</th>
+            <th scope="col" class="py-2 text-right font-semibold">Fechas</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            FREQUENCY_LABELS.map(({ key, label }) => (
+              <tr class="border-b border-surface-alt">
+                <th scope="row" class="py-2 pr-4 font-normal">{label}</th>
+                <td class="py-2 text-right">{percent(counts[key][numero])}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
     </section>
 
     {

@@ -20,7 +20,7 @@ Se le llama "zona de confort" porque describe la energía a la que vuelves de fo
 
 ## Cómo leerlo
 
-Para leer tu Punto E, busca el significado general del arcano que te corresponde —puedes encontrarlo en su página dedicada dentro de nuestro [catálogo de los 22 arcanos](/arcanos/)— y pregúntate cómo esa energía se manifiesta específicamente como tu forma de sentirte "en casa" contigo mismo. Si tu Punto E es un arcano de acción, como El Mago o El Carro, probablemente te sientas más estable estando en movimiento que en reposo. Si es un arcano más introspectivo, como El Ermitaño o La Sacerdotisa, tu estabilidad suele depender de tener espacio propio y tiempo a solas, incluso en medio de una vida social activa.
+Para leer tu Punto E, busca el significado general del arcano que te corresponde —puedes encontrarlo en su página dedicada dentro de nuestro [catálogo de los 22 arcanos](/arcanos/)— y pregúntate cómo esa energía se manifiesta específicamente como tu forma de sentirte "en casa" contigo mismo. Si tu Punto E es un arcano de acción, como El Emperador o El Carro, probablemente te sientas más estable estando en movimiento que en reposo. Si es un arcano más introspectivo, como El Ermitaño o El Colgado, tu estabilidad suele depender de tener espacio propio y tiempo a solas, incluso en medio de una vida social activa.
 
 ## La diferencia entre zona de confort y propósito
 
@@ -28,4 +28,4 @@ Es común confundir el Punto E con el propósito de vida, pero describen cosas d
 
 ## Ejemplos por arcano
 
-Algunos ejemplos concretos: quien tiene el [Arcano 11 (La Fuerza)](/arcanos/arcano-11-la-fuerza/) en su Punto E suele sentirse más estable sosteniendo situaciones difíciles con calma que evitando el conflicto por completo. Quien tiene el [Arcano 17 (La Estrella)](/arcanos/arcano-17-la-estrella/) necesita tener algo que lo inspire, un horizonte hacia el cual mirar, para sentirse en paz. Quien tiene el [Arcano 22 (El Loco)](/arcanos/arcano-22-el-loco/) encuentra su estabilidad, paradójicamente, en la libertad y la variedad, no en la rutina fija. Si quieres ver el significado completo de tu propio Punto E, calcula tu matriz gratis en nuestra [calculadora de la Matriz del Destino](/) y consulta la interpretación detallada de tu arcano central.
+Algunos ejemplos concretos: quien tiene el [Arcano 11 (La Fuerza)](/arcanos/arcano-11-la-fuerza/) en su Punto E suele sentirse más estable sosteniendo situaciones difíciles con calma que evitando el conflicto por completo. Quien tiene el [Arcano 9 (El Ermitaño)](/arcanos/arcano-9-el-ermitano/) necesita tiempo a solas y silencio para sentirse en paz. Quien tiene el [Arcano 22 (El Loco)](/arcanos/arcano-22-el-loco/) encuentra su estabilidad, paradójicamente, en la libertad y la variedad, no en la rutina fija. Si quieres ver el significado completo de tu propio Punto E, calcula tu matriz gratis en nuestra [calculadora de la Matriz del Destino](/) y consulta la interpretación detallada de tu arcano central.

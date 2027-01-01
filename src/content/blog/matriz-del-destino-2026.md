@@ -60,7 +60,7 @@ Esa discrepancia es normal y muy informativa: significa que el mundo alrededor e
 
 ## Cómo combinar tu año personal con tu matriz
 
-El año personal describe el tono; tu matriz describe el instrumento. Si tu punto E —tu zona de confort— es un arcano estable como el Emperador o la Templanza, un 2026 de arranques te va a exigir salir de tu terreno. Si en cambio tu centro es el Mago, el Loco o la Rueda de la Fortuna, el año universal 1 juega a tu favor y probablemente sea uno de los mejores del ciclo para ti.
+El año personal describe el tono; tu matriz describe el instrumento. Si tu punto E —tu zona de confort— es un arcano estable como el Emperador o la Templanza, un 2026 de arranques te va a exigir salir de tu terreno. Si en cambio tu centro es el Carro, el Loco o la Rueda de la Fortuna, el año universal 1 juega a tu favor y probablemente sea uno de los mejores del ciclo para ti.
 
 También merece una mirada tu [cola kármica](/guias/cola-karmica/): los años 1 tienden a activar los patrones heredados relacionados con empezar y sostener, así que si tu cola habla de proyectos abandonados o de miedo a exponerse, 2026 te lo va a poner delante.
 
