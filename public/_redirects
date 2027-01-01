@@ -26,4 +26,13 @@
 /arcanos/20/ /arcanos/arcano-20-el-juicio/ 301
 /arcanos/21/ /arcanos/arcano-21-el-mundo/ 301
 /arcanos/22/ /arcanos/arcano-22-el-loco/ 301
-/blog/arcano-8-la-fuerza-matriz-del-destino/ /blog/arcano-11-la-fuerza-matriz-del-destino/ 301
+/blog/arcano-8-la-fuerza-matriz-del-destino/ /arcanos/arcano-11-la-fuerza/ 301
+
+# Blog posts merged into the page that covers the same topic.
+/blog/arcano-2-la-sacerdotisa-matriz-del-destino/ /arcanos/arcano-2-la-sacerdotisa/ 301
+/blog/arcano-11-la-fuerza-matriz-del-destino/ /arcanos/arcano-11-la-fuerza/ 301
+/blog/arcano-13-la-muerte-matriz-del-destino/ /arcanos/arcano-13-la-muerte/ 301
+/blog/arcano-17-la-estrella-matriz-del-destino/ /arcanos/arcano-17-la-estrella/ 301
+/blog/arcano-22-el-loco-matriz-del-destino/ /arcanos/arcano-22-el-loco/ 301
+/blog/chakras-numerologia-matriz-del-destino/ /guias/chakras-en-la-matriz-del-destino/ 301
+/blog/cola-karmica-que-es-como-trabajarla/ /guias/cola-karmica/ 301

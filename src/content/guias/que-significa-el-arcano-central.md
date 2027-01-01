@@ -21,7 +21,11 @@ El cálculo sigue la misma lógica de reducción que el resto del sistema. Prime
 
 ## Qué significa en tu vida
 
-El arcano central describe la energía de fondo que sostiene toda tu personalidad: no es "lo que haces" ni "hacia dónde vas", sino el terreno desde el cual actúas en cualquier área de tu vida. Si tu arcano central es un número de acción, como El Mago o El Carro, es probable que tu forma de ser se apoye en el movimiento y la iniciativa. Si es un número más introspectivo, como El Ermitaño o La Luna, tu energía de fondo probablemente dependa más de la reflexión y el mundo interior. A diferencia de tu propósito de vida, que señala una dirección, el arcano central describe una identidad: quién eres cuando nada te está exigiendo nada en particular.
+El arcano central describe la energía de fondo que sostiene toda tu personalidad: no es "lo que haces" ni "hacia dónde vas", sino el terreno desde el cual actúas en cualquier área de tu vida. Si tu arcano central es un número de acción, como El Emperador o El Carro, es probable que tu forma de ser se apoye en el movimiento y la iniciativa. Si es un número más introspectivo, como El Ermitaño o La Luna, tu energía de fondo probablemente dependa más de la reflexión y el mundo interior. A diferencia de tu propósito de vida, que señala una dirección, el arcano central describe una identidad: quién eres cuando nada te está exigiendo nada en particular.
+
+## Qué arcanos pueden estar en el centro
+
+No todos los arcanos pueden ser centrales. Calculamos la matriz de todas las fechas de nacimiento entre 1900 y 2026, y seis arcanos nunca quedan en el centro: el 1, el 2, el 15, el 17, el 19 y el 21. Si una página te asigna uno de ellos como arcano central, revisa el cálculo. En cada ficha de los [22 arcanos](/arcanos/) puedes ver con qué frecuencia aparece cada número.
 
 ## La diferencia entre el arcano central y la zona de confort
 
